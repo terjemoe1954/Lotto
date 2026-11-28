@@ -64,6 +64,7 @@ final class InternationalLotteryEntry {
     var date: Date = Date()
     var mainNumbers: [Int] = []
     var extraNumbers: [Int] = []
+    var originCode: String? = nil
     var systemMembershipJSON: String? = nil
 
     init(game: InternationalGame, isDraw: Bool, date: Date, main: [Int], extra: [Int]) {
@@ -77,7 +78,7 @@ final class InternationalLotteryEntry {
         mainNumbers.map(String.init).joined(separator: " – ") + "  +  " + extraNumbers.map(String.init).joined(separator: " – ")
     }
     var archiveRecord: InternationalLotteryRecord {
-        InternationalLotteryRecord(gameID: gameID, isDraw: isDraw, date: date, mainNumbers: mainNumbers, extraNumbers: extraNumbers, systemMembershipJSON: systemMembershipJSON)
+        InternationalLotteryRecord(gameID: gameID, isDraw: isDraw, date: date, mainNumbers: mainNumbers, extraNumbers: extraNumbers, systemMembershipJSON: systemMembershipJSON, originCode: originCode)
     }
 }
 
@@ -88,6 +89,7 @@ nonisolated struct InternationalLotteryRecord: Codable, Equatable, Sendable {
     var mainNumbers: [Int]
     var extraNumbers: [Int]
     var systemMembershipJSON: String? = nil
+    var originCode: String? = nil
 
     @MainActor var key: String {
         "\(gameID)|\(isDraw)|\(LotteryCalendar.text(date))|\(mainNumbers.sorted())|\(extraNumbers.sorted())"
@@ -98,6 +100,7 @@ nonisolated struct InternationalLotteryRecord: Codable, Equatable, Sendable {
             throw InternationalLotteryError.invalidDraw(LotteryCalendar.text(date))
         }
         let model = InternationalLotteryEntry(game: game, isDraw: isDraw, date: date, main: mainNumbers, extra: extraNumbers)
+        model.originCode = isDraw ? nil : originCode
         model.systemMembershipJSON = isDraw ? nil : systemMembershipJSON
         return model
     }

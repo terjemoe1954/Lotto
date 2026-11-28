@@ -1,0 +1,8 @@
+Lotto 1.1 (19) - Opphavsmerking av rekker
+
+- H = Historikk, B = Blandet, T = Tilfeldig/variasjon, E = Egen rekke, F = ekstra Favorittrekke. Systemrekker uten annet kjent opphav vises som S. Gamle ukjente rekker vises med strek.
+- Lagre forslag med de ulike metodene. Test enkeltlagring og Lagre alle.
+- Legg inn en egen rekke og kontroller E. Hvis tallene i et forslag endres manuelt, skal merket bli E. Bare endring av dato beholder opphavet.
+- Kontroller merkene i egne rekker, Mine registreringer og Ukesrapport, samt PDF/Excel-eksport.
+- Kontroller at nye merker kommer over mellom iPhone og iPad via iCloud, uten doble rekker.
+- Ta backup og kontroller at eldre rekker fortsatt er tilgjengelige. Gamle rekker merkes ikke automatisk som egne.

@@ -50,6 +50,7 @@ import SwiftData
         for row in source.results {
             let key = Key(row.makeModel())
             if let index = nationalKeys[key] {
+                if national[index].originCode == nil { national[index].originCode = row.originCode }
                 national[index].systemMembershipJSON = LotterySystemSelection.merging(national[index].systemMembershipJSON, row.systemMembershipJSON)
             } else { nationalKeys[key] = national.count; national.append(row) }
         }
@@ -60,6 +61,7 @@ import SwiftData
                 if row.isDraw { result.append(row); continue }
                 let key = Key(game: row.gameID, date: row.date, main: row.mainNumbers, extra: row.extraNumbers)
                 if let index = keys[key] {
+                    if result[index].originCode == nil { result[index].originCode = row.originCode }
                     result[index].systemMembershipJSON = LotterySystemSelection.merging(result[index].systemMembershipJSON, row.systemMembershipJSON)
                 } else { keys[key] = result.count; result.append(row) }
             }

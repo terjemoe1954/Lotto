@@ -36,7 +36,7 @@ enum WeeklyLotteryPDF {
                     }
                     draw("\(pageIndex * WeeklyLotteryReport.rowsPerPage + index + 1)", x: 48, y: y, width: 25, size: 10)
                     let labels = row.systems.prefix(2).compactMap { item in systems.firstIndex(of: item).map { "S\($0 + 1)" } }.joined(separator: ", ") + (row.systems.count > 2 ? ", +\(row.systems.count - 2)" : "")
-                    draw(row.game.title, x: 73, y: y, width: 88, size: 10)
+                    draw("[" + row.originLabel + "] " + row.game.title, x: 73, y: y, width: 88, size: 10)
                     if !labels.isEmpty { draw(labels, x: 73, y: y + 11, width: 88, size: 7) }
                     draw(WeeklyLotteryReport.dateText(row.date), x: 161, y: y, width: 78, size: 10)
                     draw(row.mainText, x: 239, y: y, width: 187, size: 10, monospaced: true)

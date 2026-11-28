@@ -177,6 +177,7 @@ struct InternationalLotteryView: View {
                             .foregroundStyle(.secondary)
                     }
                     if !showingDraws {
+                        Text(LotteryRowOrigin.legend).font(.footnote).foregroundStyle(.secondary)
                         Text("Sortert etter flest rette hovedtall, deretter tilleggstall. Grønn markering gjelder dagens ordinære premiegrupper; kontroller gevinst hos Norsk Tipping. Tilleggstrekninger og historiske regelendringer er ikke beregnet.")
                             .font(.footnote).foregroundStyle(.secondary)
                     }
@@ -184,6 +185,7 @@ struct InternationalLotteryView: View {
                         let match = snapshot.matches[entry.persistentModelID]
                         VStack(alignment: .leading, spacing: 5) {
                             Text(LotteryCalendar.text(entry.date)).font(.caption).foregroundStyle(.secondary)
+                            if !entry.isDraw { Text("[" + LotteryRowOrigin.label(entry.originCode, isSystem: !LotterySystemSelection.decode(entry.systemMembershipJSON).isEmpty) + "]").font(.caption.bold()) }
                             Text(entry.numbersText).font(.headline).monospacedDigit()
                             if !entry.isDraw {
                                 Text(match.map { "\($0.main) hovedtall + \($0.extra) \(game.extraTitle.lowercased()) rette. Sjekk eventuell premie hos Norsk Tipping." } ?? "Venter på trekningsresultat").font(.subheadline).foregroundStyle(.secondary)
@@ -262,6 +264,7 @@ struct LotteryEntryEditor: View {
     let mode: LotteryEditorMode
     var initialRow: InternationalSuggestedRow? = nil
     var initialDate: Date? = nil
+    var initialOriginCode: String? = nil
     @Query private var favoriteChanges: [LotteryFavoriteChange]
     @Environment(\.dismiss) private var dismiss
     @Environment(\.modelContext) private var context
@@ -345,7 +348,12 @@ struct LotteryEntryEditor: View {
             if existing.contains(where: { Set($0.mainNumbers) == main && Set($0.extraNumbers) == extra }) {
                 errorMessage = "Denne rekken er allerede lagret på denne datoen."; return
             }
-            try LotteryOwnRowStore.insert(InternationalLotteryEntry(game: game, isDraw: mode == .draw, date: date, main: main.sorted(), extra: extra.sorted()), context: context)
+            let entry = InternationalLotteryEntry(game: game, isDraw: mode == .draw, date: date, main: main.sorted(), extra: extra.sorted())
+            if mode == .row {
+                let unchanged = initialRow.map { $0.mainNumbers.sorted() == main.sorted() && $0.extraNumbers.sorted() == extra.sorted() } ?? false
+                entry.originCode = unchanged ? (initialOriginCode ?? "E") : "E"
+            }
+            try LotteryOwnRowStore.insert(entry, context: context)
             try context.save()
             dismiss()
         } catch { context.rollback(); errorMessage = error.localizedDescription }

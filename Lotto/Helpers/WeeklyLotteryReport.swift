@@ -44,6 +44,9 @@ struct LotteryReportRow: Identifiable, Equatable {
     let date: Date
     let mainNumbers: [Int]
     let extraNumbers: [Int]
+    var originCode: String? = nil
+    var originLabel: String { LotteryRowOrigin.label(originCode, isSystem: !systems.isEmpty) }
+    var matches: LotteryReportMatches? = nil
     var isRegistered = false
     var legacyDeliveryKey: String? = nil
     var systems: [LotterySystemSelection] = []
@@ -64,6 +67,7 @@ enum WeeklyLotteryReport {
             var row = LotteryReportRow(game: .lotto, date: LotteryCalendar.day($0.dato),
                 mainNumbers: [$0.nr1,$0.nr2,$0.nr3,$0.nr4,$0.nr5,$0.nr6,$0.nr7].sorted(), extraNumbers: [],
                 legacyDeliveryKey: "\(LottoDateSupport.normalize($0.dato).timeIntervalSince1970)-" + [$0.nr1,$0.nr2,$0.nr3,$0.nr4,$0.nr5,$0.nr6,$0.nr7].map(String.init).joined(separator: "-"))
+            row.originCode = $0.originCode
             row.systems = LotterySystemSelection.decode($0.systemMembershipJSON)
             return row
         }
@@ -71,6 +75,7 @@ enum WeeklyLotteryReport {
             guard let game = LotteryReportGame(rawValue: entry.gameID), game != .lotto else { return nil }
             var row = LotteryReportRow(game: game, date: LotteryCalendar.day(entry.date),
                                     mainNumbers: entry.mainNumbers.sorted(), extraNumbers: entry.extraNumbers.sorted())
+            row.originCode = entry.originCode
             row.systems = LotterySystemSelection.decode(entry.systemMembershipJSON)
             return row
         }
@@ -88,6 +93,7 @@ enum WeeklyLotteryReport {
             var row = input
             row.systems = Array(Set(row.systems)).sorted { $0.id < $1.id }
             if let index = positions[row.id] {
+                if result[index].originCode == nil { result[index].originCode = row.originCode }
                 result[index].systems = Array(Set(result[index].systems + row.systems)).sorted { $0.id < $1.id }
             } else {
                 positions[row.id] = result.count
@@ -120,5 +126,53 @@ enum WeeklyLotteryDelivery {
             copy.isRegistered = registered.contains(row.id) || row.legacyDeliveryKey.map { legacy.contains($0) } == true
             return copy
         }
+    }
+}
+
+/// Result comparison is transient: it never changes a saved row or delivery mark.
+struct LotteryReportMatches: Equatable {
+    let main: Set<Int>
+    let extra: Set<Int>
+    var summary: String { "\(main.count) rette hovedtall + \(extra.count) rette tilleggstall" }
+}
+
+extension WeeklyLotteryReport {
+    static func comparing(_ rows: [LotteryReportRow], draws: [LotteryPrizeTable]) -> [LotteryReportRow] {
+        let byDate = Dictionary(draws.map { ($0.key, $0) }, uniquingKeysWith: { first, _ in first })
+        return rows.map { row in
+            var copy = row
+            guard let draw = byDate[row.game.rawValue + "|" + LotteryCalendar.text(row.date)] else {
+                copy.matches = nil
+                return copy
+            }
+            copy.matches = LotteryReportMatches(
+                main: Set(row.mainNumbers).intersection(draw.main),
+                extra: Set(row.game == .lotto ? row.mainNumbers : row.extraNumbers).intersection(draw.extra))
+            return copy
+        }
+    }
+    /// Keep games separate; known results precede rows awaiting a draw. Stable ties.
+    static func mostMatchesFirst(_ rows: [LotteryReportRow]) -> [LotteryReportRow] {
+        rows.sorted {
+            if $0.game != $1.game { return $0.game.position < $1.game.position }
+            if ($0.matches != nil) != ($1.matches != nil) { return $0.matches != nil }
+            if $0.matches?.main.count != $1.matches?.main.count {
+                return ($0.matches?.main.count ?? -1) > ($1.matches?.main.count ?? -1)
+            }
+            if $0.matches?.extra.count != $1.matches?.extra.count {
+                return ($0.matches?.extra.count ?? -1) > ($1.matches?.extra.count ?? -1)
+            }
+            if $0.date != $1.date { return $0.date < $1.date }
+            return $0.id < $1.id
+        }
+    }
+}
+
+/// Unknown legacy origins stay unknown rather than being guessed as manual input.
+enum LotteryRowOrigin {
+    static let legend = "H = Historikk · B = Blandet · T = Tilfeldig/variasjon · E = Egen · F = Favoritt · S = System · – = ukjent"
+    static func label(_ code: String?, isSystem: Bool = false) -> String {
+        if let code, ["H","B","T","E","F"].contains(code) { return code }
+        return isSystem ? "S" : "–"
     }
 }

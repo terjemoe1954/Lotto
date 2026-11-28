@@ -74,6 +74,7 @@ struct FirstView: View {
                         Picker("Trekningsdato", selection: Binding(get: { activeDate }, set: { selectedDraw = $0; showAll = false })) {
                             ForEach(drawDates, id: \.self) { date in Text(LotteryCalendar.text(date)).tag(date) }
                         }
+                        Text(LotteryRowOrigin.legend).font(.footnote).foregroundStyle(.secondary)
                         Text("Bare dine rekker for valgt trekning vises.")
                             .font(.footnote).foregroundStyle(.secondary)
                         Text("Sortert etter flest rette hovedtall, deretter tilleggstall. Grønn markering gjelder ordinære premiegrupper; kontroller gevinst hos Norsk Tipping. Tilleggstrekninger og historiske regelendringer er ikke beregnet.")
@@ -98,6 +99,7 @@ struct FirstView: View {
                         ForEach(showAll ? visibleRows : Array(visibleRows.prefix(50))) { row in
                             let comparison = snapshot.comparisons[row.persistentModelID]
                             VStack(alignment: .leading, spacing: 5) {
+                                Text("[" + LotteryRowOrigin.label(row.originCode, isSystem: !LotterySystemSelection.decode(row.systemMembershipJSON).isEmpty) + "]").font(.caption.bold())
                                 Text(LotteryCalendar.text(row.dato)).font(.caption).foregroundStyle(.secondary)
                                 Text(numbers(row).map(String.init).joined(separator: " · ")).font(.headline).monospacedDigit()
                                 if let comparison {

@@ -18,9 +18,13 @@ import SwiftData
     static func insert(_ row: LotteryReportRow, context: ModelContext) {
         if row.game == .lotto {
             let n = row.mainNumbers.sorted()
-            context.insert(Result(dato: row.date, nr1: n[0], nr2: n[1], nr3: n[2], nr4: n[3], nr5: n[4], nr6: n[5], nr7: n[6], weekNr: LottoDateSupport.weekNumber(for: row.date)))
+            let entry = Result(dato: row.date, nr1: n[0], nr2: n[1], nr3: n[2], nr4: n[3], nr5: n[4], nr6: n[5], nr7: n[6], weekNr: LottoDateSupport.weekNumber(for: row.date))
+            entry.originCode = row.originCode
+            context.insert(entry)
         } else if let game = InternationalGame(rawValue: row.game.rawValue) {
-            context.insert(InternationalLotteryEntry(game: game, isDraw: false, date: row.date, main: row.mainNumbers.sorted(), extra: row.extraNumbers.sorted()))
+            let entry = InternationalLotteryEntry(game: game, isDraw: false, date: row.date, main: row.mainNumbers.sorted(), extra: row.extraNumbers.sorted())
+            entry.originCode = row.originCode
+            context.insert(entry)
         }
     }
     static func replace(_ original: LotteryReportRow, with replacement: LotteryReportRow, context: ModelContext) throws {
@@ -36,7 +40,9 @@ import SwiftData
         }
         do {
             try removeModels(keys: [original.id], context: context)
-            insert(replacement, context: context)
+            var revised = replacement
+            revised.originCode = original.mainNumbers.sorted() == replacement.mainNumbers.sorted() && original.extraNumbers.sorted() == replacement.extraNumbers.sorted() ? original.originCode : "E"
+            insert(revised, context: context)
             // Explicit correction replaces the old delivered row, rather than doubling expenses.
             try LotteryDeliverySync.stage(false, keys: [original.id], context: context)
             if delivered[original.id]?.registered == true {

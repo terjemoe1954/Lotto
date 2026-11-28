@@ -48,6 +48,7 @@ struct MyLotteryView: View {
     @State private var result: Result = Result()
     let initialDrawDate: Date?
     let initialNumbers: [Int]?
+    let initialOriginCode: String?
     
     @State private var nr1Text: String = ""
     @State private var nr2Text: String = ""
@@ -83,9 +84,10 @@ struct MyLotteryView: View {
             )
     }
 
-    init(initialDrawDate: Date? = nil, initialNumbers: [Int]? = nil) {
+    init(initialDrawDate: Date? = nil, initialNumbers: [Int]? = nil, initialOriginCode: String? = nil) {
         self.initialDrawDate = initialDrawDate
         self.initialNumbers = initialNumbers
+        self.initialOriginCode = initialOriginCode
     }
     
     var body: some View {
@@ -208,6 +210,7 @@ struct MyLotteryView: View {
                         
                         result.weekNr = getWeekNumber(from: result.dato)
                         do {
+                            result.originCode = initialNumbers?.sorted() == enteredNumbers.sorted() ? (initialOriginCode ?? "E") : "E"
                             try LotteryOwnRowStore.insert(result, context: context)
                             try context.save()
                             // Reset form for a new entry, keep the date.

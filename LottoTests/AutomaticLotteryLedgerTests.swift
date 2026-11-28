@@ -53,6 +53,41 @@ import Testing
         let results = rows.map { AutomaticLotteryLedger.items(rows: [$0], tables: [draw])[0].prizeOre }
         #expect(results == [nil,10000,4000,5000,0])
     }
+    @Test func winningsGroupDeliveredSystemRowsAndKeepTheOverallTotalUnique() throws {
+        let first = row(main: [1,2,3,4,5,6,8])
+        let second = row(main: [1,2,3,4,5,7,8])
+        let pending = row()
+        let notDelivered = row(main: [1,2,3,4,6,7,8])
+        let older = row(date: "2026-10-31")
+        let system = LotterySystemSelection(gameID: "lotto", dateText: "2026-11-07", main: Array(1...8), extra: [])
+        let overlapping = LotterySystemSelection(gameID: "lotto", dateText: "2026-11-07", main: first.mainNumbers + [9], extra: [])
+        var saved = [first, second, pending, notDelivered].map { row in
+            var copy = row
+            copy.systems = [system]
+            return copy
+        }
+        saved[0].systems.append(overlapping)
+        let draw = LotteryPrizeTable(gameID: "lotto", date: first.date, main: Array(1...7), extra: [8], payouts: [2: 10000])
+        let oldDraw = LotteryPrizeTable(gameID: "lotto", date: older.date, main: older.mainNumbers, extra: [9], payouts: [1: 5000])
+        let tables = [draw, oldDraw]
+        let items = AutomaticLotteryLedger.items(rows: [older, first, second, first, pending], tables: tables)
+        let report = LotteryWinningsReport(items: items, savedRows: saved, tables: tables)
+
+        #expect(report.entries.count == 3)
+        let grouped = try #require(report.entries.first { $0.system == system })
+        #expect(grouped.row.mainNumbers == Array(1...8))
+        #expect(grouped.row.matches == LotteryReportMatches(main: Set(1...7), extra: [8]))
+        #expect(grouped.prizeOre == 20000)
+        #expect(grouped.hasPendingPrize)
+        #expect(report.entries.first { $0.system == overlapping }?.prizeOre == 10000)
+        #expect(report.entries.last?.row.id == older.id)
+        #expect(report.entries.last?.system == nil)
+        #expect(report.totalOre == 25000)
+        #expect(report.winningRowCount == 3)
+        #expect(report.pendingRowCount == 1)
+        #expect(report.hasSharedWinningRows)
+    }
+
     @Test func apiFixturesDecodeOrdinaryAmountsWithoutNationalRaffles() throws {
         let folder = URL(fileURLWithPath: #filePath).deletingLastPathComponent()
         for (game,file) in [(LotteryReportGame.vikinglotto,"vikinglotto-response"),(.eurojackpot,"eurojackpot-response")] {

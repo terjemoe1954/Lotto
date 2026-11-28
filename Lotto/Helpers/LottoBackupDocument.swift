@@ -163,10 +163,11 @@ struct LottoBackupResult: Codable {
     var nr6: Int
     var nr7: Int
     var weekNr: Int
+    var originCode: String? = nil
     var systemMembershipJSON: String? = nil
 
     private enum CodingKeys: String, CodingKey {
-        case dato, nr1, nr2, nr3, nr4, nr5, nr6, nr7, weekNr, systemMembershipJSON
+        case dato, nr1, nr2, nr3, nr4, nr5, nr6, nr7, weekNr, systemMembershipJSON, originCode
     }
 
     init(_ result: Result) {
@@ -179,6 +180,7 @@ struct LottoBackupResult: Codable {
         nr6 = result.nr6
         nr7 = result.nr7
         weekNr = result.weekNr
+        originCode = result.originCode
         systemMembershipJSON = result.systemMembershipJSON
     }
 
@@ -215,6 +217,7 @@ struct LottoBackupResult: Codable {
         nr6 = try container.decode(Int.self, forKey: .nr6)
         nr7 = try container.decode(Int.self, forKey: .nr7)
         weekNr = try container.decode(Int.self, forKey: .weekNr)
+        originCode = try container.decodeIfPresent(String.self, forKey: .originCode)
         systemMembershipJSON = try container.decodeIfPresent(String.self, forKey: .systemMembershipJSON)
     }
 
@@ -229,6 +232,7 @@ struct LottoBackupResult: Codable {
         try container.encode(nr6, forKey: .nr6)
         try container.encode(nr7, forKey: .nr7)
         try container.encode(weekNr, forKey: .weekNr)
+        try container.encodeIfPresent(originCode, forKey: .originCode)
         try container.encodeIfPresent(systemMembershipJSON, forKey: .systemMembershipJSON)
     }
 
@@ -244,6 +248,7 @@ struct LottoBackupResult: Codable {
             nr7: nr7,
             weekNr: weekNr
         )
+        model.originCode = originCode
         model.systemMembershipJSON = systemMembershipJSON
         return model
     }

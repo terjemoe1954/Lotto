@@ -84,7 +84,7 @@ private struct LotteryRegistrationsContent: View {
                     ForEach(Array(rows.prefix(limit))) { row in
                         VStack(alignment: .leading, spacing: 6) {
                             Text("\(row.game.title) · \(WeeklyLotteryReport.dateText(row.date))").font(.headline)
-                            Text(row.mainText + (row.extraNumbers.isEmpty ? "" : " + " + row.extraText)).monospacedDigit()
+                            Text("[" + row.originLabel + "] " + row.mainText + (row.extraNumbers.isEmpty ? "" : " + " + row.extraText)).monospacedDigit()
                             if row.isRegistered { Label("Levert", systemImage: "checkmark.square.fill").font(.caption) }
                             if !row.systems.isEmpty { Text("Del av \(row.systems.count) system(er)").font(.caption).foregroundStyle(.secondary) }
                             HStack {

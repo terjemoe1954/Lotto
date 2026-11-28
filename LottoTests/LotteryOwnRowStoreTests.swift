@@ -11,6 +11,54 @@ import Testing
     private func lotto(_ date: String, _ numbers: [Int] = [1,2,3,4,5,6,7], seconds: TimeInterval = 0) -> Result {
         Result(dato: LotteryCalendar.date(date)!.addingTimeInterval(seconds), nr1: numbers[0], nr2: numbers[1], nr3: numbers[2], nr4: numbers[3], nr5: numbers[4], nr6: numbers[5], nr7: numbers[6], weekNr: 45)
     }
+    @Test func originSurvivesBackupAndLegacyJSONStaysUnknown() throws {
+        let original = lotto("2026-11-21")
+        original.originCode = "H"
+        let payload = LottoBackupResult(original)
+        let bytes = try JSONEncoder().encode(payload)
+        #expect(try JSONDecoder().decode(LottoBackupResult.self, from: bytes).makeModel().originCode == "H")
+        var legacy = try JSONSerialization.jsonObject(with: bytes) as! [String: Any]
+        legacy.removeValue(forKey: "originCode")
+        let old = try JSONDecoder().decode(LottoBackupResult.self, from: JSONSerialization.data(withJSONObject: legacy))
+        #expect(old.makeModel().originCode == nil)
+        #expect(WeeklyLotteryReport.rows(lotto: [old.makeModel()], international: [])[0].originLabel == "–")
+        let entry = InternationalLotteryEntry(game: .eurojackpot, isDraw: false, date: LotteryCalendar.date("2026-11-20")!, main: [1,2,3,4,5], extra: [1,2])
+        entry.originCode = "T"
+        let encoded = try JSONEncoder().encode(entry.archiveRecord)
+        #expect(try JSONDecoder().decode(InternationalLotteryRecord.self, from: encoded).validatedModel().originCode == "T")
+        var legacyInternational = try JSONSerialization.jsonObject(with: encoded) as! [String: Any]
+        legacyInternational.removeValue(forKey: "originCode")
+        #expect(try JSONDecoder().decode(InternationalLotteryRecord.self, from: JSONSerialization.data(withJSONObject: legacyInternational)).originCode == nil)
+    }
+    @Test func saverLabelsFavoritesSeparatelyAndDoesNotRelabelDuplicates() throws {
+        let container = try store(), context = container.mainContext
+        let date = LotteryCalendar.date("2026-11-20")!
+        let ordinary = InternationalSuggestedRow(mainNumbers: [1,2,3,4,5], extraNumbers: [1,2])
+        let favorite = InternationalSuggestedRow(mainNumbers: [6,7,8,9,10], extraNumbers: [3,4], isFavorite: true)
+        #expect(try InternationalSuggestedRowSaver.save([ordinary,favorite], game: .eurojackpot, date: date, context: context, originCode: "B") == 2)
+        #expect(try InternationalSuggestedRowSaver.save([ordinary], game: .eurojackpot, date: date, context: context, originCode: "T") == 0)
+        let saved = try context.fetch(FetchDescriptor<InternationalLotteryEntry>())
+        #expect(saved.first { $0.mainNumbers == ordinary.mainNumbers }?.originCode == "B")
+        #expect(saved.first { $0.mainNumbers == favorite.mainNumbers }?.originCode == "F")
+        let row = WeeklyLotteryReport.rows(lotto: [], international: saved)[0]
+        var changed = row
+        changed.originCode = "H"
+        #expect(row.id == changed.id)
+        #expect(WeeklyLotteryReport.normalized([row,changed]).count == 1)
+    }
+    @Test func correctionOfNumbersBecomesOwnButDateChangeKeepsOrigin() throws {
+        let container = try store(), context = container.mainContext
+        let original = lotto("2026-11-21"); original.originCode = "H"
+        context.insert(original);try context.save()
+        let first = WeeklyLotteryReport.rows(lotto: [original], international: [])[0]
+        let moved = LotteryReportRow(game: .lotto, date: LotteryCalendar.date("2026-11-28")!, mainNumbers: first.mainNumbers, extraNumbers: [])
+        try LotteryRegistrationStore.replace(first, with: moved, context: context)
+        let stored = try LotteryRegistrationStore.ownRows(context: context)[0]
+        #expect(stored.originCode == "H")
+        let corrected = LotteryReportRow(game: .lotto, date: moved.date, mainNumbers: [1,2,3,4,5,6,8], extraNumbers: [])
+        try LotteryRegistrationStore.replace(stored, with: corrected, context: context)
+        #expect(try LotteryRegistrationStore.ownRows(context: context)[0].originCode == "E")
+    }
     @Test func blocksRepeatedSaveIncludingPendingAndReorderedNumbersButAllowsOtherDraws() throws {
         let container = try store(), context = container.mainContext
         let original = lotto("2026-11-07")

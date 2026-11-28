@@ -149,6 +149,7 @@ struct NumberPredictionForm: View {
                             SuggestedRowCard(
                                 index: index + 1,
                                 row: row,
+                                originCode: row.sourceLabel == "Favorittrekke" ? "F" : suggestionMode.originCode,
                                 isDisabled: isRowUnavailable(row),
                                 onSave: { saveSuggestedRow(row) },
                                 onTransfer: { transferSuggestedRow(row) }
@@ -217,7 +218,8 @@ struct NumberPredictionForm: View {
         .sheet(item: $rowForTransfer) { row in
             MyLotteryView(
                 initialDrawDate: selectedDate,
-                initialNumbers: row.numbers
+                initialNumbers: row.numbers,
+                initialOriginCode: row.sourceLabel == "Favorittrekke" ? "F" : suggestionMode.originCode
             )
         }
     }
@@ -299,6 +301,7 @@ struct NumberPredictionForm: View {
                     nr4: row.numbers[3], nr5: row.numbers[4], nr6: row.numbers[5], nr7: row.numbers[6],
                     weekNr: LottoDateSupport.weekNumber(for: selectedDate)
                 )
+                result.originCode = row.sourceLabel == "Favorittrekke" ? "F" : suggestionMode.originCode
                 try LotteryOwnRowStore.insert(result, context: context)
                 inserted.append(result)
             }
@@ -355,6 +358,7 @@ struct NumberPredictionForm: View {
 private struct SuggestedRowCard: View {
     let index: Int
     let row: SuggestedRow
+    let originCode: String
     let isDisabled: Bool
     let onSave: () -> Void
     let onTransfer: () -> Void
@@ -363,7 +367,7 @@ private struct SuggestedRowCard: View {
         VStack(alignment: .leading, spacing: 10) {
             HStack {
                 VStack(alignment: .leading, spacing: 2) {
-                    Text("Rekke \(index)")
+                    Text("[" + originCode + "] Rekke \(index)")
                         .font(.headline)
                     Text(row.sourceLabel)
                         .font(.caption)
@@ -460,7 +464,7 @@ private struct PrintableSuggestedRowsView: View {
 
                     ForEach(Array(chunk.enumerated()), id: \.element.id) { rowIndex, row in
                         VStack(alignment: .leading, spacing: 4) {
-                            Text("Rekke \(displayRowNumber(pageIndex: index, rowIndex: rowIndex)) - \(row.sourceLabel)")
+                            Text("[" + (row.sourceLabel == "Favorittrekke" ? "F" : suggestionMode.originCode) + "] Rekke \(displayRowNumber(pageIndex: index, rowIndex: rowIndex)) - \(row.sourceLabel)")
                                 .font(.headline)
                             Text(formattedNumbers(row.numbers))
                                 .font(.body.weight(.semibold))

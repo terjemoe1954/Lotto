@@ -82,6 +82,83 @@ enum AutomaticLotteryLedger {
     }
 }
 
+struct LotteryWinningsEntry: Identifiable {
+    let row: LotteryReportRow
+    let system: LotterySystemSelection?
+    var prizeOre: Int
+    var hasPendingPrize = false
+
+    var id: String { system?.id ?? row.id }
+}
+
+struct LotteryWinningsReport {
+    let entries: [LotteryWinningsEntry]
+    let totalOre: Int
+    let winningRowCount: Int
+    let pendingRowCount: Int
+    let hasSharedWinningRows: Bool
+
+    init(items: [AutomaticLotteryLedgerItem], savedRows: [LotteryReportRow], tables: [LotteryPrizeTable]) {
+        var memberships: [String: Set<LotterySystemSelection>] = [:]
+        for row in savedRows {
+            let date = LotteryCalendar.text(row.date)
+            let systems = row.systems.filter {
+                $0.gameID == row.game.rawValue && $0.dateText == date
+                    && Set(row.mainNumbers).isSubset(of: Set($0.main))
+                    && Set(row.extraNumbers).isSubset(of: Set($0.extra))
+            }
+            if !systems.isEmpty { memberships[row.id, default: []].formUnion(systems) }
+        }
+
+        var singles: [LotteryWinningsEntry] = []
+        var systems: [LotterySystemSelection: LotteryWinningsEntry] = [:]
+        var total = 0
+        var winningCount = 0
+        var pendingCount = 0
+        var hasOverlap = false
+        for item in items {
+            let prize = item.prizeOre ?? 0
+            let pending = item.prizeOre == nil
+            if pending { pendingCount += 1 }
+            if prize > 0 {
+                total += prize
+                winningCount += 1
+            }
+            guard prize > 0 || pending else { continue }
+
+            guard let groups = memberships[item.row.id] else {
+                if prize > 0 { singles.append(LotteryWinningsEntry(row: item.row, system: nil, prizeOre: prize)) }
+                continue
+            }
+            if prize > 0 && groups.count > 1 { hasOverlap = true }
+            for system in groups {
+                let row = LotteryReportRow(game: item.row.game, date: item.row.date,
+                                           mainNumbers: system.main, extraNumbers: system.extra)
+                var entry = systems[system] ?? LotteryWinningsEntry(row: row, system: system, prizeOre: 0)
+                entry.prizeOre += prize
+                entry.hasPendingPrize = entry.hasPendingPrize || pending
+                systems[system] = entry
+            }
+        }
+
+        let winningSystems = systems.values.filter { $0.prizeOre > 0 }
+        let matches = WeeklyLotteryReport.comparing(winningSystems.map(\.row), draws: Array(tables.reversed()))
+        let highlightedSystems = zip(winningSystems, matches).map { entry, row in
+            LotteryWinningsEntry(row: row, system: entry.system, prizeOre: entry.prizeOre,
+                                 hasPendingPrize: entry.hasPendingPrize)
+        }
+        entries = (singles + highlightedSystems).sorted {
+            if $0.row.date != $1.row.date { return $0.row.date > $1.row.date }
+            if $0.row.game != $1.row.game { return $0.row.game.position < $1.row.game.position }
+            return $0.id < $1.id
+        }
+        totalOre = total
+        winningRowCount = winningCount
+        pendingRowCount = pendingCount
+        hasSharedWinningRows = hasOverlap
+    }
+}
+
 /// Public result data only; delivery marks and own numbers are never sent to the API.
 enum LotteryPrizeAPI {
     private struct Response: Decodable { let gameResult: [Draw] }

@@ -63,7 +63,7 @@ struct InternationalSuggestionsView: View {
                             .disabled(batch.rows.allSatisfy { isSaved($0, date: batch.date) })
                         ForEach(Array(batch.rows.enumerated()), id: \.element.id) { index, row in
                             VStack(alignment: .leading, spacing: 10) {
-                                Text(row.isFavorite ? "Favorittrekke · ekstra" : "Rekke \(index + 1)").font(.caption).foregroundStyle(.secondary)
+                                Text("[" + (row.isFavorite ? "F" : batch.mode.originCode) + "] " + (row.isFavorite ? "Favorittrekke · ekstra" : "Rekke \(index + 1)")).font(.caption).foregroundStyle(.secondary)
                                 Text(row.text).font(.headline).monospacedDigit()
                                 if batch.mode != .random {
                                     Text(candidateText(row, batch: batch)).font(.caption).foregroundStyle(.secondary)
@@ -91,7 +91,7 @@ struct InternationalSuggestionsView: View {
                 }
             }
             .sheet(item: $editingRow) { row in
-                if let batch { LotteryEntryEditor(game: game, mode: .row, initialRow: row, initialDate: batch.date) }
+                if let batch { LotteryEntryEditor(game: game, mode: .row, initialRow: row, initialDate: batch.date, initialOriginCode: row.isFavorite ? "F" : batch.mode.originCode) }
             }
             .onAppear { generate() }
             .onChange(of: date) { _, _ in generate() }
@@ -141,7 +141,7 @@ struct InternationalSuggestionsView: View {
     }
     private func save(_ rows: [InternationalSuggestedRow], date: Date) {
         do {
-            let added = try InternationalSuggestedRowSaver.save(rows, game: game, date: date, context: context)
+            let added = try InternationalSuggestedRowSaver.save(rows, game: game, date: date, context: context, originCode: batch?.mode.originCode)
             message = added == 0 ? "Rekkene er allerede lagret på denne datoen." : "Lagret \(added) nye rekker på \(LotteryCalendar.text(date))."
             errorMessage = nil
         } catch { errorMessage = "Kunne ikke lagre: \(error.localizedDescription)" }

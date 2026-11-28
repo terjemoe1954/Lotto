@@ -1,0 +1,5 @@
+Mine gevinster
+- Velg en periode med leverte rekker fra flere trekninger. Sjekk at nyeste dato kommer først og at rapporten sorterer etter spill når datoen er lik.
+- Finn et levert systemspill med gevinst. Sjekk at hele systemrekken vises samlet, at riktige tall er grønne og at beløpet summerer gevinstene for de leverte delrekkene.
+- Sjekk at vanlige enkeltrekker fremdeles vises hver for seg.
+- Prøv på både iPhone og iPad.

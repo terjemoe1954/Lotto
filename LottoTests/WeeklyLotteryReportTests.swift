@@ -11,6 +11,32 @@ struct WeeklyLotteryReportTests {
         return LotteryReportRow(game: game, date: LotteryCalendar.date(date)!, mainNumbers: main,
                                 extraNumbers: game == .lotto ? [] : game == .vikinglotto ? [5] : [1,12])
     }
+    @Test func matchesUseExactGameDateAndSeparatePools() {
+        let date = LotteryCalendar.date("2026-11-17")!
+        let own = LotteryReportRow(game: .eurojackpot, date: date, mainNumbers: [1,2,3,4,5], extraNumbers: [1,12])
+        let draw = LotteryPrizeTable(gameID: "eurojackpot", date: date, main: [1,3,5,7,9], extra: [2,12], payouts: [:])
+        let wrongDay = LotteryPrizeTable(gameID: "eurojackpot", date: LotteryCalendar.date("2026-11-20")!, main: own.mainNumbers, extra: own.extraNumbers, payouts: [:])
+        let compared = WeeklyLotteryReport.comparing([own], draws: [wrongDay,draw])[0]
+        #expect(compared.matches?.main == [1,3,5])
+        #expect(compared.matches?.extra == [12])
+        #expect(compared.id == own.id && compared.isRegistered == own.isRegistered)
+        #expect(WeeklyLotteryReport.comparing([own], draws: [wrongDay])[0].matches == nil)
+        let wrongGame = LotteryPrizeTable(gameID: "vikinglotto", date: date, main: own.mainNumbers, extra: own.extraNumbers, payouts: [:])
+        #expect(WeeklyLotteryReport.comparing([own], draws: [wrongGame])[0].matches == nil)
+    }
+    @Test func lottoBonusAndResultSortingDistinguishMissingFromZero() {
+        let own = row(.lotto,"2026-11-14")
+        let draw = LotteryPrizeTable(gameID: "lotto", date: own.date, main: [1,2,3,4,8,9,10], extra: [7], payouts: [:])
+        let result = WeeklyLotteryReport.comparing([own], draws: [draw])[0]
+        #expect(result.matches?.main.count == 4 && result.matches?.extra == [7])
+        var zero = row(.lotto,"2026-11-14",offset: 3)
+        zero.matches = LotteryReportMatches(main: [], extra: [])
+        var mainOnly = row(.lotto,"2026-11-14",offset: 4)
+        mainOnly.matches = LotteryReportMatches(main: [1,2,3,4], extra: [])
+        let missing = row(.lotto,"2026-11-21")
+        let sorted = WeeklyLotteryReport.mostMatchesFirst([missing,zero,mainOnly,result])
+        #expect(sorted.map(\.id) == [result.id,mainOnly.id,zero.id,missing.id])
+    }
     @Test func isoWeekIncludesCorrectYearAcrossNewYear() {
         let week = LotteryReportWeek(date: LotteryCalendar.date("2021-01-01")!)
         #expect(week.year == 2020)

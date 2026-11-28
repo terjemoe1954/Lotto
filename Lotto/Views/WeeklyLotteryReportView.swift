@@ -17,17 +17,29 @@ private struct WeeklyLotteryReportSource: View {
     @Binding var games: Set<LotteryReportGame>
     @Query private var lottoRows: [Result]
     @Query private var internationalRows: [InternationalLotteryEntry]
+    @Query private var lottoDraws: [JackPot]
+    @Query private var internationalDraws: [InternationalLotteryEntry]
     init(year: Binding<Int>, weekNumber: Binding<Int>, games: Binding<Set<LotteryReportGame>>) {
         _year = year; _weekNumber = weekNumber; _games = games
         let week = LotteryReportWeek(year: year.wrappedValue, number: weekNumber.wrappedValue)
         let start = week.start
         let end = LotteryReportWeek.calendar.date(byAdding: .day, value: 7, to: start)!
+        _lottoDraws = Query(filter: #Predicate<JackPot> { $0.dato >= start && $0.dato < end })
+        _internationalDraws = Query(filter: #Predicate<InternationalLotteryEntry> { $0.isDraw && $0.date >= start && $0.date < end })
         _lottoRows = Query(filter: #Predicate<Result> { $0.dato >= start && $0.dato < end })
         _internationalRows = Query(filter: #Predicate<InternationalLotteryEntry> { !$0.isDraw && $0.date >= start && $0.date < end })
     }
+    private var draws: [LotteryPrizeTable] {
+        lottoDraws.map { draw in
+            LotteryPrizeTable(gameID: "lotto", date: draw.dato,
+                main: [draw.nr1,draw.nr2,draw.nr3,draw.nr4,draw.nr5,draw.nr6,draw.nr7], extra: [draw.nr8], payouts: [:])
+        } + internationalDraws.map {
+            LotteryPrizeTable(gameID: $0.gameID, date: $0.date, main: $0.mainNumbers, extra: $0.extraNumbers, payouts: [:])
+        }
+    }
     var body: some View {
         WeeklyLotteryReportContent(year: $year, weekNumber: $weekNumber, games: $games,
-            baseRows: WeeklyLotteryReport.rows(lotto: lottoRows, international: internationalRows))
+            baseRows: WeeklyLotteryReport.comparing(WeeklyLotteryReport.rows(lotto: lottoRows, international: internationalRows), draws: draws))
     }
 }
 
@@ -61,7 +73,7 @@ private struct WeeklyLotteryReportContent: View {
     var body: some View {
         // Build delivery state once per render, rather than repeatedly sorting the full archive.
         let eligible = LotteryDeliverySync.applying(baseRows.filter { games.contains($0.game) }, records: deliveryChanges.map(\.record))
-        let visible = eligible.filter { !hideRegistered || !$0.isRegistered }
+        let visible = WeeklyLotteryReport.mostMatchesFirst(eligible.filter { !hideRegistered || !$0.isRegistered })
         let chosen = visible.filter { selected.contains($0.id) }
         NavigationStack {
             List {
@@ -103,6 +115,11 @@ private struct WeeklyLotteryReportContent: View {
                         exporting = true
                     }.disabled(chosen.isEmpty)
                     Text("Rapporten bruker lagrede egne rekker. Lagre ønskede forslag først. Merk rekken som registrert etter levering; da beregnes innsats og ordinær gevinst i Spilleoversikt. Uken følger norsk ISO-uke fra mandag til søndag, med årstall.")
+                        .font(.footnote).foregroundStyle(.secondary)
+                }
+                Section("Treff på rekkene") {
+                    Text(LotteryRowOrigin.legend).font(.footnote).foregroundStyle(.secondary)
+                    Text("Flest rette hovedtall først, deretter tilleggstall, innenfor hvert spill. Grønne tall med hake er treff i lagret trekning for rekkens dato. Lotto-tilleggstallet markeres blant de sju spilte tallene. Manglende resultat betyr ikke null rette. Treff vises også for rekker som ikke er merket levert; dette er ikke en bekreftelse på gevinst.")
                         .font(.footnote).foregroundStyle(.secondary)
                 }
                 if visible.isEmpty {
@@ -176,12 +193,14 @@ private struct WeeklyLotteryReportContent: View {
                     Image(systemName: selected.contains(row.id) ? "checkmark.circle.fill" : "circle")
                         .font(.title3).foregroundStyle(row.isRegistered ? Color.gray : Color.accentColor)
                     VStack(alignment: .leading, spacing: 5) {
-                        Text(WeeklyLotteryReport.dateText(row.date)).font(.caption)
+                        Text("[" + row.originLabel + "] " + WeeklyLotteryReport.dateText(row.date)).font(.caption)
                         ForEach(row.systems) { system in
                             Label("System: " + system.numbersText, systemImage: "square.grid.3x3").font(.caption).foregroundStyle(.secondary)
                         }
-                        Text(row.mainText + (row.extraNumbers.isEmpty ? "" : "  +  " + row.extraText))
-                            .font(.headline).monospacedDigit()
+                        matchedNumbers(row)
+                        Text(row.matches?.summary ?? "Resultat mangler for denne trekningen")
+                            .font(.subheadline)
+                            .foregroundStyle(.secondary)
                     }
                     .foregroundStyle(row.isRegistered ? Color.secondary : Color.primary)
                 }
@@ -204,6 +223,19 @@ private struct WeeklyLotteryReportContent: View {
         }
         .padding(.vertical, 6)
         .listRowBackground(row.isRegistered ? Color.secondary.opacity(0.06) : Color.clear)
+    }
+    private func matchedNumbers(_ row: LotteryReportRow) -> some View {
+        (numberText(row.mainNumbers, mainHits: row.matches?.main ?? [], extraHits: row.game == .lotto ? row.matches?.extra ?? [] : [])
+         + (row.extraNumbers.isEmpty ? Text("") : Text("  +  ") + numberText(row.extraNumbers, mainHits: [], extraHits: row.matches?.extra ?? [])))
+            .font(.headline).monospacedDigit()
+    }
+    private func numberText(_ numbers: [Int], mainHits: Set<Int>, extraHits: Set<Int>) -> Text {
+        numbers.sorted().enumerated().reduce(Text("")) { result, item in
+            let hit = mainHits.contains(item.element) || extraHits.contains(item.element)
+            let suffix = extraHits.contains(item.element) ? "✓+" : hit ? "✓" : ""
+            return result + Text(item.offset == 0 ? "" : "  ") +
+                Text(String(format: "%02d", item.element) + suffix).foregroundColor(hit ? .green : .primary)
+        }
     }
     private func selectAll() { selected = Set(visibleRows.map(\.id)) }
 }

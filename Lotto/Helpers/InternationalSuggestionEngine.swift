@@ -3,6 +3,7 @@ import SwiftData
 
 enum InternationalSuggestionMode: String, CaseIterable, Identifiable {
     case history, mixed, random
+    var originCode: String { self == .history ? "H" : self == .mixed ? "B" : "T" }
     var id: String { rawValue }
     var title: String {
         switch self {
@@ -160,7 +161,7 @@ enum InternationalSuggestionEngine {
 @MainActor
 enum InternationalSuggestedRowSaver {
     static func save(_ rows: [InternationalSuggestedRow], game: InternationalGame,
-                     date: Date, context: ModelContext) throws -> Int {
+                     date: Date, context: ModelContext, originCode: String? = nil) throws -> Int {
         let day = LotteryCalendar.day(date)
         // Validate the entire selection before changing the database.
         for row in rows {
@@ -177,8 +178,10 @@ enum InternationalSuggestedRowSaver {
             for row in rows {
                 let normalized = InternationalSuggestedRow(mainNumbers: row.mainNumbers.sorted(), extraNumbers: row.extraNumbers.sorted())
                 if known.insert(normalized.id).inserted {
-                    try LotteryOwnRowStore.insert(InternationalLotteryEntry(game: game, isDraw: false, date: day,
-                                                            main: normalized.mainNumbers, extra: normalized.extraNumbers), context: context)
+                    let entry = InternationalLotteryEntry(game: game, isDraw: false, date: day,
+                                                          main: normalized.mainNumbers, extra: normalized.extraNumbers)
+                    entry.originCode = row.isFavorite ? "F" : originCode
+                    try LotteryOwnRowStore.insert(entry, context: context)
                     added += 1
                 }
             }

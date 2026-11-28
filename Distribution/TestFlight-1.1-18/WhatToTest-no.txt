@@ -1,0 +1,9 @@
+Lotto 1.1 (18) – Treff i ukesrapporten
+
+• Åpne Ukesrapport med egne rekker og lagrede resultater for samme dato.
+• Kontroller antall rette hovedtall og tilleggstall. Eurojackpot-stjernetall telles separat.
+• Treffer vises grønt med hake. Tilleggstreff merkes ✓+; i Lotto markeres tilleggstreff blant de sju spilte tallene.
+• Rekkene sorteres per spill med flest rette hovedtall først, deretter flest rette tilleggstall.
+• En manglende trekning vises som «Resultat mangler», ikke null rette. Tirsdags- og fredagstrekninger skal ikke blandes.
+• Kontroller visning og lesbarhet på både iPhone og iPad, samt at Levert-markering og utvalg fortsatt fungerer.
+• Dette gjelder skjermlisten i ukesrapporten. PDF/Excel-formatene er uendret. Treff på en lagret rekke er ikke bekreftelse på gevinst eller levering.

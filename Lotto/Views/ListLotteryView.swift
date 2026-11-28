@@ -118,7 +118,7 @@ struct ListLotteryView: View {
                             }
                             Text("Uke: \(result.weekNr)")
                                 .font(.headline)
-                            Text(formattedNumbers(for: result))
+                            Text("[" + LotteryRowOrigin.label(result.originCode, isSystem: !LotterySystemSelection.decode(result.systemMembershipJSON).isEmpty) + "] " + formattedNumbers(for: result))
                                 .monospacedDigit()
                         }
                         .tag(selectionKey(for: result))

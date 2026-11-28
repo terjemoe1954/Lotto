@@ -233,3 +233,11 @@ The in-app manual (Settings > Hjelp > Åpne brukermanual) was rewritten to cover
 Utført 17. november 2026: Lotto-forslag har nå «Lagre alle», som i de andre spillene. Allerede brukte rekker hoppes over, og eventuell ekstra favorittrekke tas med.
 
 TestFlight 1.1 (17): «Lagre alle» i Lotto-forslag, inkludert ekstra favorittrekke. Allerede lagrede rekker hoppes over. Simulator 17.11.2026: én rekke + samlet lagring ga 6 unike rekker; ny åpning med fire nye forslag ga 10 unike rekker, ingen dubletter og ingen levert-markeringer. Kontrollert i separat app uten iCloud.
+
+18.11.2026 – Ukesrapport viser rette hovedtall og tilleggstall per rekke mot lagret trekning for samme spill og dato. Treff markeres grønt med hake; tilleggstreff har ✓+. Listen sorteres per spill med flest hovedtreff først, så tilleggstreff. Resultat mangler vises når trekningen ikke er lagret. Dette gjelder skjermlisten; eksportformatene er uendret.
+
+Kontroll 18.11.2026: simulatorbygg bestod. Isolert kontroll av de faktiske sammenlignings-/sorteringsfunksjonene bestod for spill/dato, separate tallgrupper, Lotto-tilleggstall, stabil sortering, manglende resultat mot null treff og uendret rekke-ID/leveringsstatus. Swift Testing-suiten ble avbrutt fordi simulatoren ble stående ved Apple-logoen. Visuell kontroll er ikke bekreftet. Build 17 i TestFlight er uendret.
+
+20.11.2026: Opphavsmerking i egne rekker og ukesrapport: H historikk, B blandet, T tilfeldig/variasjon, E manuelt valgt, F ekstra favoritt, S system uten annet kjent opphav. Gamle ukjente rekker vises med –. Valg av annen dato bevarer merket; endrede tall blir E. Opphavet følger backup og to nye valgfrie SwiftData-felt (Result.originCode og InternationalLotteryEntry.originCode). CloudKit-feltene må klargjøres før neste TestFlight-build. Ingen automatisk datainnhenting endret.
+
+Kontroll av opphavsmerking 20.11.2026: simulatorbygg bestod; 16 tester i LotteryOwnRowStoreTests og WeeklyLotteryReportTests bestod i isolert app uten iCloud. Omfatter backup med/uten originCode, favorittmerking, uendrede dublettnøkler og opphav ved tall-/datoendring. Ingen ny TestFlight-build lastet opp, og CloudKit-produksjonsskjema er ikke endret.

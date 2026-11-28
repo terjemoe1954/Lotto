@@ -12,6 +12,7 @@ enum SuggestionMode: String, CaseIterable, Identifiable, Codable {
     case balansert
     case sjansen
 
+    var originCode: String { self == .trygg ? "H" : self == .balansert ? "B" : "T" }
     var id: String { rawValue }
 
     var title: String {

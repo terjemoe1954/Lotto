@@ -83,12 +83,14 @@ import SwiftData
             let keptInternational = Dictionary(grouping: try context.fetch(FetchDescriptor<InternationalLotteryEntry>()).filter { !$0.isDraw && !removedInternational.contains($0.persistentModelID) }, by: { LotteryOwnRowStore.Key($0) })
             for row in plan.lotto {
                 if let kept = keptNational[LotteryOwnRowStore.Key(row)]?.first {
+                    if kept.originCode == nil { kept.originCode = row.originCode }
                     kept.systemMembershipJSON = LotterySystemSelection.merging(kept.systemMembershipJSON, row.systemMembershipJSON)
                 }
                 context.delete(row)
             }
             for row in plan.international {
                 if let kept = keptInternational[LotteryOwnRowStore.Key(row)]?.first {
+                    if kept.originCode == nil { kept.originCode = row.originCode }
                     kept.systemMembershipJSON = LotterySystemSelection.merging(kept.systemMembershipJSON, row.systemMembershipJSON)
                 }
                 context.delete(row)

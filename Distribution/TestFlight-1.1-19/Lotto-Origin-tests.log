@@ -1,0 +1,805 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project /private/tmp/Lotto-Origin-Test/Lotto.xcodeproj -scheme Lotto -configuration Debug -destination "platform=iOS Simulator,id=1AC5CF22-4235-4E14-B4E8-244FC3B74F2C" -derivedDataPath /private/tmp/Lotto-Origin CODE_SIGNING_ALLOWED=NO CODE_SIGN_ENTITLEMENTS= -parallel-testing-enabled NO "-only-testing:LottoTests/LotteryOwnRowStoreTests" "-only-testing:LottoTests/WeeklyLotteryReportTests" test
+
+Build settings from command line:
+    CODE_SIGN_ENTITLEMENTS = 
+    CODE_SIGNING_ALLOWED = NO
+
+2026-11-20 07:46:03.316 xcodebuild[79657:1560282] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (2 targets)
+    Target 'LottoTests' in project 'Lotto'
+        ➜ Explicit dependency on target 'Lotto' in project 'Lotto'
+    Target 'Lotto' in project 'Lotto' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /tmp/Lotto-Origin-Test/Lotto/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: c555e7400eba3c5760e75c63bf4cb97c
+Build description path: /tmp/Lotto-Origin/Build/Intermediates.noindex/XCBuildData/c555e7400eba3c5760e75c63bf4cb97c.xcbuilddata
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+    cd /tmp/Lotto-Origin-Test/Lotto.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -o /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json
+
+MkDir /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /bin/mkdir -p /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/empty-LottoTests.plist (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/empty-LottoTests.plist
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.hmap (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftFileList (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftFileList
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_const_extract_protocols.json (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftConstValuesFileList (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.LinkFileList (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.LinkFileList
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-OutputFileMap.json (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-project-headers.hmap (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyMetadataFileList (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyStaticMetadataFileList (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-own-target-headers.hmap (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-generated-files.hmap (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-target-headers.hmap (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-non-framework-target-headers.hmap (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    write-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-non-framework-target-headers.hmap
+
+MkDir /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /bin/mkdir -p /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns
+
+CpResource /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/lotto.json /tmp/Lotto-Origin-Test/Lotto/Helpers/lotto.json (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/Lotto-Origin-Test/Lotto/Helpers/lotto.json /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app
+
+CpResource /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/international-draws.json /tmp/Lotto-Origin-Test/Lotto/Helpers/international-draws.json (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/Lotto-Origin-Test/Lotto/Helpers/international-draws.json /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app
+
+CpResource /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/README.md /tmp/Lotto-Origin-Test/README.md (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/Lotto-Origin-Test/README.md /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app
+
+GenerateAssetSymbols /tmp/Lotto-Origin-Test/Lotto/Assets.xcassets (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /tmp/Lotto-Origin-Test/Lotto/Assets.xcassets --compile /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_dependencies --output-partial-info-plist /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 26.2 --platform iphonesimulator --bundle-identifier com.terjemoe.Lotto.OriginTest --generate-swift-asset-symbols /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols.h
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+Ld /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/__preview.dylib normal (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -install_name @rpath/Lotto.debug.dylib -Xlinker -dead_strip -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_dependency_info.dat -o /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/__preview.dylib
+
+CpResource /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PrivacyInfo.xcprivacy /tmp/Lotto-Origin-Test/Lotto/PrivacyInfo.xcprivacy (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/Lotto-Origin-Test/Lotto/PrivacyInfo.xcprivacy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app
+
+CompileAssetCatalogVariant thinned /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app /tmp/Lotto-Origin-Test/Lotto/Assets.xcassets (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /tmp/Lotto-Origin-Test/Lotto/Assets.xcassets --compile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_dependencies_thinned --output-partial-info-plist /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --filter-for-thinning-device-configuration iPhone18,3 --filter-for-device-os-version 27.2 --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 26.2 --platform iphonesimulator
+/* com.apple.actool.compilation-results */
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist_thinned
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Lotto normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Lotto -Onone @/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios26.2-simulator -g -module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/Lotto-Origin/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-Origin/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-Origin/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-generated-files.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-own-target-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-project-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -working-directory /tmp/Lotto-Origin-Test -experimental-emit-module-separately -disable-cmo
+
+SwiftCompile normal arm64 Compiling\ WeeklyLotteryReport.swift,\ WeeklyLotteryWorkbook.swift,\ FindWinnerView.swift,\ FirstView.swift,\ InternationalStatisticsView.swift,\ InternationalSuggestionsView.swift,\ ListLotteryView.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/WeeklyLotteryReport.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/WeeklyLotteryWorkbook.swift /tmp/Lotto-Origin-Test/Lotto/Views/FindWinnerView.swift /tmp/Lotto-Origin-Test/Lotto/Views/FirstView.swift /tmp/Lotto-Origin-Test/Lotto/Views/InternationalStatisticsView.swift /tmp/Lotto-Origin-Test/Lotto/Views/InternationalSuggestionsView.swift /tmp/Lotto-Origin-Test/Lotto/Views/ListLotteryView.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/WeeklyLotteryReport.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile WeeklyLotteryReport.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/WeeklyLotteryWorkbook.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile WeeklyLotteryWorkbook.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/FindWinnerView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile FindWinnerView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/FirstView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile FirstView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/InternationalStatisticsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalStatisticsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/InternationalSuggestionsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalSuggestionsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/ListLotteryView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile ListLotteryView.swift
+
+SwiftCompile normal arm64 Compiling\ LotterySystem.swift,\ LotterySystemSelection.swift,\ LotteryWeightedSampling.swift,\ LottoAppPreferences.swift,\ LottoBackupDocument.swift,\ LottoBackupStore.swift,\ LottoCloudDevelopment.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotterySystem.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotterySystemSelection.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryWeightedSampling.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoAppPreferences.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoBackupDocument.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoBackupStore.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoCloudDevelopment.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotterySystem.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySystem.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotterySystemSelection.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySystemSelection.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryWeightedSampling.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryWeightedSampling.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoAppPreferences.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoAppPreferences.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoBackupDocument.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoBackupDocument.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoBackupStore.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoBackupStore.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoCloudDevelopment.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoCloudDevelopment.swift
+
+SwiftCompile normal arm64 Compiling\ ListRowsView.swift,\ LotteryCloudStatusSection.swift,\ LotteryDuplicateCleanupView.swift,\ LotteryFavoritesView.swift,\ LotteryHomeView.swift,\ LotteryLedgerView.swift,\ LotteryOddsSummary.swift /tmp/Lotto-Origin-Test/Lotto/Views/ListRowsView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryCloudStatusSection.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryDuplicateCleanupView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryFavoritesView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryHomeView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryLedgerView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryOddsSummary.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/ListRowsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile ListRowsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryCloudStatusSection.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryCloudStatusSection.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryDuplicateCleanupView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryDuplicateCleanupView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryFavoritesView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryFavoritesView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryHomeView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryHomeView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryLedgerView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryLedgerView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryOddsSummary.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOddsSummary.swift
+
+SwiftCompile normal arm64 Compiling\ JackPot.swift,\ Result.swift,\ AutomaticLotteryLedger.swift,\ InternationalLottery.swift,\ InternationalLotteryStatistics.swift,\ InternationalSuggestionEngine.swift,\ LotteryDeliverySync.swift,\ LotteryDuplicateCleanup.swift /tmp/Lotto-Origin-Test/Lotto/DataModels/JackPot.swift /tmp/Lotto-Origin-Test/Lotto/DataModels/Result.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/AutomaticLotteryLedger.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/InternationalLottery.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/InternationalLotteryStatistics.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/InternationalSuggestionEngine.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryDeliverySync.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryDuplicateCleanup.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/DataModels/JackPot.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile JackPot.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/DataModels/Result.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile Result.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/AutomaticLotteryLedger.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile AutomaticLotteryLedger.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/InternationalLottery.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalLottery.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/InternationalLotteryStatistics.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalLotteryStatistics.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/InternationalSuggestionEngine.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalSuggestionEngine.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryDeliverySync.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryDeliverySync.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryDuplicateCleanup.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryDuplicateCleanup.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ Lotto (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    
+
+SwiftCompile normal arm64 Compiling\ LotteryFavorites.swift,\ LotteryHomeSnapshot.swift,\ LotteryLedger.swift,\ LotteryOdds.swift,\ LotteryOwnGamesReset.swift,\ LotteryOwnRowStore.swift,\ LotteryRegistrationStore.swift,\ LotterySpending.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryFavorites.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryHomeSnapshot.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryLedger.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryOdds.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryOwnGamesReset.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryOwnRowStore.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryRegistrationStore.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LotterySpending.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryFavorites.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryFavorites.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryHomeSnapshot.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryHomeSnapshot.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryLedger.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryLedger.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryOdds.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOdds.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryOwnGamesReset.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOwnGamesReset.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryOwnRowStore.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOwnRowStore.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotteryRegistrationStore.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryRegistrationStore.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LotterySpending.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySpending.swift
+
+SwiftCompile normal arm64 Compiling\ LotteryOwnGamesResetView.swift,\ LotteryRegistrationsView.swift,\ LotterySpendingSection.swift,\ LotterySystemView.swift,\ LotteryWinningsView.swift,\ LottoPrivacyView.swift,\ MyLotteryView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryOwnGamesResetView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryRegistrationsView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotterySpendingSection.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotterySystemView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LotteryWinningsView.swift /tmp/Lotto-Origin-Test/Lotto/Views/LottoPrivacyView.swift /tmp/Lotto-Origin-Test/Lotto/Views/MyLotteryView.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryOwnGamesResetView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOwnGamesResetView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryRegistrationsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryRegistrationsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotterySpendingSection.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySpendingSection.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotterySystemView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySystemView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LotteryWinningsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryWinningsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/LottoPrivacyView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoPrivacyView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/MyLotteryView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile MyLotteryView.swift
+
+SwiftCompile normal arm64 Compiling\ NewJackpotView.swift,\ NumberCountsView.swift,\ NumberPredictionForm.swift,\ PrintController.swift,\ WeeklyLotteryReportView.swift,\ StartApp.swift,\ GeneratedAssetSymbols.swift /tmp/Lotto-Origin-Test/Lotto/Views/NewJackpotView.swift /tmp/Lotto-Origin-Test/Lotto/Views/NumberCountsView.swift /tmp/Lotto-Origin-Test/Lotto/Views/NumberPredictionForm.swift /tmp/Lotto-Origin-Test/Lotto/Views/PrintController.swift /tmp/Lotto-Origin-Test/Lotto/Views/WeeklyLotteryReportView.swift /tmp/Lotto-Origin-Test/Lotto/StartApp.swift /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Lotto' from project 'Lotto')
+/tmp/Lotto-Origin-Test/Lotto/Views/WeeklyLotteryReportView.swift:229:10: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+227 |     private func matchedNumbers(_ row: LotteryReportRow) -> some View {
+228 |         (numberText(row.mainNumbers, mainHits: row.matches?.main ?? [], extraHits: row.game == .lotto ? row.matches?.extra ?? [] : [])
+229 |          + (row.extraNumbers.isEmpty ? Text("") : Text("  +  ") + numberText(row.extraNumbers, mainHits: [], extraHits: row.matches?.extra ?? [])))
+    |          `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+230 |             .font(.headline).monospacedDigit()
+231 |     }
+
+/tmp/Lotto-Origin-Test/Lotto/Views/WeeklyLotteryReportView.swift:229:65: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+227 |     private func matchedNumbers(_ row: LotteryReportRow) -> some View {
+228 |         (numberText(row.mainNumbers, mainHits: row.matches?.main ?? [], extraHits: row.game == .lotto ? row.matches?.extra ?? [] : [])
+229 |          + (row.extraNumbers.isEmpty ? Text("") : Text("  +  ") + numberText(row.extraNumbers, mainHits: [], extraHits: row.matches?.extra ?? [])))
+    |                                                                 `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+230 |             .font(.headline).monospacedDigit()
+231 |     }
+
+/tmp/Lotto-Origin-Test/Lotto/Views/WeeklyLotteryReportView.swift:236:64: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+234 |             let hit = mainHits.contains(item.element) || extraHits.contains(item.element)
+235 |             let suffix = extraHits.contains(item.element) ? "✓+" : hit ? "✓" : ""
+236 |             return result + Text(item.offset == 0 ? "" : "  ") +
+    |                                                                `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+237 |                 Text(String(format: "%02d", item.element) + suffix).foregroundColor(hit ? .green : .primary)
+238 |         }
+
+/tmp/Lotto-Origin-Test/Lotto/Views/WeeklyLotteryReportView.swift:236:27: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+234 |             let hit = mainHits.contains(item.element) || extraHits.contains(item.element)
+235 |             let suffix = extraHits.contains(item.element) ? "✓+" : hit ? "✓" : ""
+236 |             return result + Text(item.offset == 0 ? "" : "  ") +
+    |                           `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+237 |                 Text(String(format: "%02d", item.element) + suffix).foregroundColor(hit ? .green : .primary)
+238 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/NewJackpotView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile NewJackpotView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/NumberCountsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile NumberCountsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/NumberPredictionForm.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile NumberPredictionForm.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/PrintController.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile PrintController.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Views/WeeklyLotteryReportView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile WeeklyLotteryReportView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/StartApp.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile StartApp.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile GeneratedAssetSymbols.swift
+
+LinkAssetCatalog /tmp/Lotto-Origin-Test/Lotto/Assets.xcassets (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-linkAssetCatalog --thinned /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_output/thinned --thinned-dependencies /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist_thinned --unthinned /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_output/unthinned --unthinned-dependencies /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist_unthinned --output /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app --plist-output /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist
+note: Emplaced /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/AppIcon76x76@2x~ipad.png (in target 'Lotto' from project 'Lotto')
+note: Emplaced /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Assets.car (in target 'Lotto' from project 'Lotto')
+note: Emplaced /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/AppIcon60x60@2x.png (in target 'Lotto' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotteryFavorites.swift, LotteryHomeSnapshot.swift, LotteryLedger.swift, LotteryOdds.swift, LotteryOwnGamesReset.swift, LotteryOwnRowStore.swift, LotteryRegistrationStore.swift, LotterySpending.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 Compiling\ LottoDateSupport.swift,\ LottoDrawUpdater.swift,\ LottoRules.swift,\ LottoStatistics.swift,\ LottoSuggestionEngine.swift,\ SettingsView.swift,\ WeeklyLotteryPDF.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoDateSupport.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoDrawUpdater.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoRules.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoStatistics.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoSuggestionEngine.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/SettingsView.swift /tmp/Lotto-Origin-Test/Lotto/Helpers/WeeklyLotteryPDF.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoDateSupport.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoDateSupport.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoDrawUpdater.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoDrawUpdater.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoRules.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoRules.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoStatistics.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoStatistics.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/LottoSuggestionEngine.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoSuggestionEngine.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/SettingsView.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile SettingsView.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/Lotto/Helpers/WeeklyLotteryPDF.swift (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile WeeklyLotteryPDF.swift
+
+ProcessInfoPlistFile /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Info.plist /tmp/Lotto-Origin-Test/Lotto/Info.plist (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-infoPlistUtility /tmp/Lotto-Origin-Test/Lotto/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PkgInfo -expandbuildsettings -format binary -platform iphonesimulator -additionalcontentfile /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/assetcatalog_generated_info.plist -o /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotterySystem.swift, LotterySystemSelection.swift, LotteryWeightedSampling.swift, LottoAppPreferences.swift, LottoBackupDocument.swift, LottoBackupStore.swift, LottoCloudDevelopment.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Compiling JackPot.swift, Result.swift, AutomaticLotteryLedger.swift, InternationalLottery.swift, InternationalLotteryStatistics.swift, InternationalSuggestionEngine.swift, LotteryDeliverySync.swift, LotteryDuplicateCleanup.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for Lotto (in target 'Lotto' from project 'Lotto')
+
+SwiftDriver\ Compilation\ Requirements Lotto normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Lotto -Onone @/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios26.2-simulator -g -module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/Lotto-Origin/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-Origin/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-Origin/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-generated-files.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-own-target-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-project-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -working-directory /tmp/Lotto-Origin-Test -experimental-emit-module-separately -disable-cmo
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftdoc (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftdoc /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+SwiftMergeGeneratedHeaders /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/Lotto-Swift.h /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-Swift.h (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-swiftHeaderTool -arch arm64 /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -o /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/Lotto-Swift.h
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.abi.json (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.abi.json /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftsourceinfo (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftsourceinfo /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver LottoTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LottoTests -Onone @/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios26.5-simulator -g -module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/Lotto-Origin/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-Origin/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-Origin/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-generated-files.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-own-target-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-project-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-Swift.h -working-directory /tmp/Lotto-Origin-Test -experimental-emit-module-separately -disable-cmo
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/Testing-1NC3K5GGT05ZD.swiftmodule
+
+SwiftDriverJobDiscovery normal arm64 Compiling LottoDateSupport.swift, LottoDrawUpdater.swift, LottoRules.swift, LottoStatistics.swift, LottoSuggestionEngine.swift, SettingsView.swift, WeeklyLotteryPDF.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotteryOwnGamesResetView.swift, LotteryRegistrationsView.swift, LotterySpendingSection.swift, LotterySystemView.swift, LotteryWinningsView.swift, LottoPrivacyView.swift, MyLotteryView.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftExplicitDependencyCompileModuleFromInterface arm64 /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules/_Testing_Foundation-1R7TQ1NCO48N4.swiftmodule
+
+SwiftCompile normal arm64 Compiling\ LotterySystemTests.swift,\ LottoTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotterySystemTests.swift /tmp/Lotto-Origin-Test/LottoTests/LottoTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotterySystemTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySystemTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LottoTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LottoTests.swift
+
+SwiftEmitModule normal arm64 Emitting\ module\ for\ LottoTests (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    
+
+SwiftCompile normal arm64 Compiling\ InternationalSuggestionTests.swift,\ LotteryDeliverySyncTests.swift,\ LotteryDuplicateCleanupTests.swift /tmp/Lotto-Origin-Test/LottoTests/InternationalSuggestionTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryDeliverySyncTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryDuplicateCleanupTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/InternationalSuggestionTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalSuggestionTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryDeliverySyncTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryDeliverySyncTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryDuplicateCleanupTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryDuplicateCleanupTests.swift
+
+SwiftCompile normal arm64 Compiling\ LotteryOddsTests.swift,\ LotteryOwnGamesResetTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryOddsTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryOwnGamesResetTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryOddsTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOddsTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryOwnGamesResetTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOwnGamesResetTests.swift
+
+SwiftCompile normal arm64 Compiling\ LotteryFavoritesTests.swift,\ LotteryHomeSnapshotTests.swift,\ LotteryLedgerTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryFavoritesTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryHomeSnapshotTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryLedgerTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryFavoritesTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryFavoritesTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryHomeSnapshotTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryHomeSnapshotTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryLedgerTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryLedgerTests.swift
+
+SwiftCompile normal arm64 Compiling\ OfflineBackupIntegrationTests.swift,\ WeeklyLotteryReportTests.swift /tmp/Lotto-Origin-Test/LottoTests/OfflineBackupIntegrationTests.swift /tmp/Lotto-Origin-Test/LottoTests/WeeklyLotteryReportTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/OfflineBackupIntegrationTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile OfflineBackupIntegrationTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/WeeklyLotteryReportTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile WeeklyLotteryReportTests.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotteryOddsTests.swift, LotteryOwnGamesResetTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 Compiling\ LotterySpendingTests.swift,\ LotterySystemMembershipTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotterySpendingTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotterySystemMembershipTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotterySpendingTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySpendingTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotterySystemMembershipTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotterySystemMembershipTests.swift
+
+SwiftDriverJobDiscovery normal arm64 Compiling NewJackpotView.swift, NumberCountsView.swift, NumberPredictionForm.swift, PrintController.swift, WeeklyLotteryReportView.swift, StartApp.swift, GeneratedAssetSymbols.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 Compiling\ AutomaticLotteryLedgerTests.swift,\ InternationalLotteryTests.swift,\ InternationalStatisticsTests.swift /tmp/Lotto-Origin-Test/LottoTests/AutomaticLotteryLedgerTests.swift /tmp/Lotto-Origin-Test/LottoTests/InternationalLotteryTests.swift /tmp/Lotto-Origin-Test/LottoTests/InternationalStatisticsTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/AutomaticLotteryLedgerTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile AutomaticLotteryLedgerTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/InternationalLotteryTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalLotteryTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/InternationalStatisticsTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile InternationalStatisticsTests.swift
+
+SwiftDriverJobDiscovery normal arm64 Emitting module for LottoTests (in target 'LottoTests' from project 'Lotto')
+
+SwiftDriver\ Compilation\ Requirements LottoTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LottoTests -Onone @/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios26.5-simulator -g -module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/Lotto-Origin/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-Origin/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-Origin/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-generated-files.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-own-target-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-project-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-Swift.h -working-directory /tmp/Lotto-Origin-Test -experimental-emit-module-separately -disable-cmo
+
+SwiftDriverJobDiscovery normal arm64 Compiling ListRowsView.swift, LotteryCloudStatusSection.swift, LotteryDuplicateCleanupView.swift, LotteryFavoritesView.swift, LotteryHomeView.swift, LotteryLedgerView.swift, LotteryOddsSummary.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 Compiling\ LotteryOwnRowStoreTests.swift,\ LotteryRegistrationsTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryOwnRowStoreTests.swift /tmp/Lotto-Origin-Test/LottoTests/LotteryRegistrationsTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryOwnRowStoreTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryOwnRowStoreTests.swift
+
+SwiftCompile normal arm64 /tmp/Lotto-Origin-Test/LottoTests/LotteryRegistrationsTests.swift (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-SwiftPerFileCompile LotteryRegistrationsTests.swift
+
+SwiftMergeGeneratedHeaders /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources/LottoTests-Swift.h /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-Swift.h (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-swiftHeaderTool -arch arm64 /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-Swift.h -o /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources/LottoTests-Swift.h
+
+SwiftDriverJobDiscovery normal arm64 Compiling WeeklyLotteryReport.swift, WeeklyLotteryWorkbook.swift, FindWinnerView.swift, FirstView.swift, InternationalStatisticsView.swift, InternationalSuggestionsView.swift, ListLotteryView.swift (in target 'Lotto' from project 'Lotto')
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftmodule (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftmodule /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/arm64-apple-ios-simulator.swiftmodule
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftdoc (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftdoc /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/arm64-apple-ios-simulator.swiftdoc
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/arm64-apple-ios-simulator.abi.json /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.abi.json (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.abi.json /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/arm64-apple-ios-simulator.abi.json
+
+Copy /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftsourceinfo (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftsourceinfo /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/LottoTests.swiftmodule/Project/arm64-apple-ios-simulator.swiftsourceinfo
+
+SwiftDriver\ Compilation Lotto normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Lotto -Onone @/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList -DDEBUG -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios26.2-simulator -g -module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/Lotto-Origin/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -emit-localized-strings -emit-localized-strings-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64 -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-Origin/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-Origin/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-generated-files.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-own-target-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-project-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -working-directory /tmp/Lotto-Origin-Test -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto.debug.dylib normal (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.2-simulator -dynamiclib -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/Lotto-Origin/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F/tmp/Lotto-Origin/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -filelist /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.LinkFileList -install_name @rpath/Lotto.debug.dylib -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_dependency_info.dat -fobjc-link-runtime -fprofile-instr-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -Xlinker -alias -Xlinker _main -Xlinker ___debug_main_executable_dylib_entry_point -o /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto.debug.dylib
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotteryFavoritesTests.swift, LotteryHomeSnapshotTests.swift, LotteryLedgerTests.swift (in target 'LottoTests' from project 'Lotto')
+
+ConstructStubExecutorLinkFileList /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-ExecutorLinkFileList-normal-arm64.txt (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    construct-stub-executor-link-file-list /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto.debug.dylib /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor_no_swift_entry_point.a /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libPreviewsJITStubExecutor.a --output /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-ExecutorLinkFileList-normal-arm64.txt
+note: Using stub executor library with Swift entry point. (in target 'Lotto' from project 'Lotto')
+
+Ld /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto normal (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.2-simulator -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -Xlinker -rpath -Xlinker @executable_path -Xlinker -rpath -Xlinker @executable_path/Frameworks -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -e ___debug_blank_executor_main -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_dylib -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-DebugDylibPath-normal-arm64.txt -Xlinker -sectcreate -Xlinker __TEXT -Xlinker __debug_instlnm -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-DebugDylibInstallName-normal-arm64.txt -Xlinker -filelist -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto-ExecutorLinkFileList-normal-arm64.txt /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto.debug.dylib -o /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotterySystemTests.swift, LottoTests.swift (in target 'LottoTests' from project 'Lotto')
+
+CopySwiftLibs /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto.debug.dylib --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Frameworks --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/SystemExtensions --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Frameworks --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Lotto --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 26.2 --bundle-identifier com.terjemoe.Lotto.OriginTest --output /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app --target-triple arm64-apple-ios26.2-simulator --binary-file /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto --dependency-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto_dependency_info.dat --stringsdata-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList --metadata-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto.DependencyMetadataFileList --static-metadata-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Objects-normal/arm64/Lotto.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-11-20 07:46:13.267 appintentsmetadataprocessor[79714:1560798] Starting App Intents metadata extraction
+2026-11-20 07:46:13.276 appintentsmetadataprocessor[79714:1560798] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+SwiftDriverJobDiscovery normal arm64 Compiling InternationalSuggestionTests.swift, LotteryDeliverySyncTests.swift, LotteryDuplicateCleanupTests.swift (in target 'LottoTests' from project 'Lotto')
+
+AppIntentsSSUTraining (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Info.plist --temp-dir-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/ssu --bundle-id com.terjemoe.Lotto.OriginTest --product-path /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app --extracted-metadata-path /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Metadata.appintents --metadata-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/Lotto.build/Lotto.DependencyMetadataFileList --source-file /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Info.plist --archive-ssu-assets
+2026-11-20 07:46:13.325 appintentsnltrainingprocessor[79717:1560810] Parsing options for appintentsnltrainingprocessor
+2026-11-20 07:46:13.326 appintentsnltrainingprocessor[79717:1560810] Starting AppIntents SSU YAML Generation
+2026-11-20 07:46:13.328 appintentsnltrainingprocessor[79717:1560810] No AppShortcuts found - Skipping.
+
+CpResource /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/vikinglotto-response.json /tmp/Lotto-Origin-Test/LottoTests/vikinglotto-response.json (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/Lotto-Origin-Test/LottoTests/vikinglotto-response.json /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest
+
+CpResource /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/eurojackpot-response.json /tmp/Lotto-Origin-Test/LottoTests/eurojackpot-response.json (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /tmp/Lotto-Origin-Test/LottoTests/eurojackpot-response.json /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest
+
+ProcessInfoPlistFile /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Info.plist /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/empty-LottoTests.plist (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-infoPlistUtility /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/empty-LottoTests.plist -producttype com.apple.product-type.bundle.unit-test -expandbuildsettings -format binary -platform iphonesimulator -o /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Info.plist
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotterySpendingTests.swift, LotterySystemMembershipTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Compiling LotteryOwnRowStoreTests.swift, LotteryRegistrationsTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Compiling OfflineBackupIntegrationTests.swift, WeeklyLotteryReportTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftDriverJobDiscovery normal arm64 Compiling AutomaticLotteryLedgerTests.swift, InternationalLotteryTests.swift, InternationalStatisticsTests.swift (in target 'LottoTests' from project 'Lotto')
+
+SwiftDriver\ Compilation LottoTests normal arm64 com.apple.xcode.tools.swift.compiler (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name LottoTests -Onone @/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftFileList -DDEBUG -plugin-path /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/host/plugins/testing -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -target arm64-apple-ios26.5-simulator -g -module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -Xfrontend -serialize-debugging-options -profile-coverage-mapping -profile-generate -enable-testing -index-store-path /tmp/Lotto-Origin/Index.noindex/DataStore -Xcc -D_LIBCPP_HARDENING_MODE\=_LIBCPP_HARDENING_MODE_DEBUG -swift-version 5 -I /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -Isystem /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -F /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -c -j8 -enable-batch-mode -incremental -Xcc -ivfsstatcache -Xcc /tmp/Lotto-Origin/SDKStatCaches.noindex/iphonesimulator27.2-24B8118-cc78df9d8a9de6526dea716b1c70fd8e.sdkstatcache -output-file-map /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-Origin/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-Origin/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-Origin/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-generated-files.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-own-target-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests-project-headers.hmap -Xcc -I/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/include -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/DerivedSources -Xcc -DDEBUG\=1 -emit-objc-header -emit-objc-header-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests-Swift.h -working-directory /tmp/Lotto-Origin-Test -experimental-emit-module-separately -disable-cmo
+
+Ld /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/LottoTests normal (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.5-simulator -bundle -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk -O0 -Xlinker -no_warn_duplicate_libraries -L/tmp/Lotto-Origin/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -L/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -L/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib -F/tmp/Lotto-Origin/Build/Intermediates.noindex/EagerLinkingTBDs/Debug-iphonesimulator -F/tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/Library/Frameworks -iframework /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk/Developer/Library/Frameworks -filelist /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.LinkFileList -Xlinker -rpath -Xlinker @loader_path/Frameworks -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -bundle_loader /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto -Xlinker -object_path_lto -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_lto.o -rdynamic -Xlinker -no_deduplicate -Xlinker -objc_abi_version -Xlinker 2 -Xlinker -debug_variant -Xlinker -dependency_info -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_dependency_info.dat -fobjc-link-runtime -fprofile-instr-generate -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphonesimulator -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.swiftmodule -Xlinker -needed_framework -Xlinker XCTest -framework XCTest -Xlinker -needed-lXCTestSwiftSupport -lXCTestSwiftSupport /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/Lotto.debug.dylib -o /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/LottoTests
+
+CopySwiftLibs /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-swiftStdLibTool --copy --verbose --scan-executable /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/LottoTests --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Frameworks --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/PlugIns --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/SystemExtensions --scan-folder /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Extensions --platform iphonesimulator --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Frameworks --strip-bitcode --scan-executable /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/usr/lib/libXCTestSwiftSupport.dylib --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+Ignoring --strip-bitcode because --sign was not passed
+
+ExtractAppIntentsMetadata (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name LottoTests --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneSimulator.platform/Developer/SDKs/iPhoneSimulator27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 26.5 --bundle-identifier com.terjemoe.LottoTests --output /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest --target-triple arm64-apple-ios26.5-simulator --binary-file /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/LottoTests --dependency-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests_dependency_info.dat --stringsdata-file /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftFileList --metadata-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyMetadataFileList --static-metadata-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/Objects-normal/arm64/LottoTests.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-11-20 07:46:14.842 appintentsmetadataprocessor[79721:1560870] Starting App Intents metadata extraction
+2026-11-20 07:46:14.844 appintentsmetadataprocessor[79721:1560870] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+AppIntentsSSUTraining (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Info.plist --temp-dir-path /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/ssu --bundle-id com.terjemoe.LottoTests --product-path /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest --extracted-metadata-path /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Metadata.appintents --metadata-file-list /tmp/Lotto-Origin/Build/Intermediates.noindex/Lotto.build/Debug-iphonesimulator/LottoTests.build/LottoTests.DependencyMetadataFileList --source-file /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest/Info.plist --archive-ssu-assets
+2026-11-20 07:46:14.865 appintentsnltrainingprocessor[79722:1560872] Parsing options for appintentsnltrainingprocessor
+2026-11-20 07:46:14.866 appintentsnltrainingprocessor[79722:1560872] Starting AppIntents SSU YAML Generation
+2026-11-20 07:46:14.866 appintentsnltrainingprocessor[79722:1560872] No AppShortcuts found - Skipping.
+
+RegisterExecutionPolicyException /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-RegisterExecutionPolicyException /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest
+
+Touch /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest (in target 'LottoTests' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    /usr/bin/touch -c /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app/PlugIns/LottoTests.xctest
+
+Validate /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /tmp/Lotto-Origin-Test
+    builtin-validationUtility /tmp/Lotto-Origin/Build/Products/Debug-iphonesimulator/Lotto.app -shallow-bundle -infoplist-subpath Info.plist
+
+PruneExplicitPrecompiledModules /tmp/Lotto-Origin/Build/Intermediates.noindex/SwiftExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/Lotto-Origin/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/Lotto-Origin/Build/Intermediates.noindex/ExplicitPrecompiledModules
+
+/Users/terjemoe/Library/Developer/CoreSimulator/Devices/1AC5CF22-4235-4E14-B4E8-244FC3B74F2C/data/Containers/Data/Application/C3667A0B-D372-4AD5-95A2-2F77A661CAA6/Library/Application Support/
+2026-11-20 07:46:43.642502+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+2026-11-20 07:46:44.602001+0100 Lotto[79778:1561594] [XPCErrors] non-launching port is incompatible with service identifier "com.apple.PointerUI.pointeruid.default-service"
+2026-11-20 07:46:44.678695+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+2026-11-20 07:46:44.678848+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+2026-11-20 07:46:44.678905+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+2026-11-20 07:46:44.706630+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+objc[79778]: Class UIAccessibilityLoaderWebShared is implemented in both /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.86PHfe/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebCore.axbundle/WebCore (0x1096e4310) and /private/var/run/com.apple.security.cryptexd/mnt/com.apple.iPhoneOS.SimulatorRuntime-v24.2.8117.0.86PHfe/Library/Developer/CoreSimulator/Profiles/Runtimes/iOS 27.2.simruntime/Contents/Resources/RuntimeRoot/System/Library/AccessibilityBundles/WebKit.axbundle/WebKit (0x109718398). This may cause spurious casting failures and mysterious crashes. One of the duplicates must be removed or renamed.
+2026-11-20 07:46:49.932119+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+2026-11-20 07:46:49.932269+0100 Lotto[79778:1561594] [API] cannot add handler to 0 from 0 - dropping
+Test Suite 'Selected tests' started at 2026-11-20 07:46:51.265.
+Test Suite 'LottoTests.xctest' started at 2026-11-20 07:46:51.274.
+Test Suite 'LottoTests.xctest' passed at 2026-11-20 07:46:51.274.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.000) seconds
+Test Suite 'Selected tests' passed at 2026-11-20 07:46:51.278.
+	 Executed 0 tests, with 0 failures (0 unexpected) in 0.000 (0.013) seconds
+◇ Test run started.
+↳ Testing Library Version: 2403
+↳ Target Platform: arm64-apple-ios17.0-simulator
+◇ Suite LotteryOwnRowStoreTests started.
+◇ Test originSurvivesBackupAndLegacyJSONStaysUnknown() started.
+✔ Test originSurvivesBackupAndLegacyJSONStaysUnknown() passed after 0.160 seconds.
+◇ Test saverLabelsFavoritesSeparatelyAndDoesNotRelabelDuplicates() started.
+✔ Test saverLabelsFavoritesSeparatelyAndDoesNotRelabelDuplicates() passed after 0.079 seconds.
+◇ Test correctionOfNumbersBecomesOwnButDateChangeKeepsOrigin() started.
+✔ Test correctionOfNumbersBecomesOwnButDateChangeKeepsOrigin() passed after 0.046 seconds.
+◇ Test blocksRepeatedSaveIncludingPendingAndReorderedNumbersButAllowsOtherDraws() started.
+✔ Test blocksRepeatedSaveIncludingPendingAndReorderedNumbersButAllowsOtherDraws() passed after 0.012 seconds.
+◇ Test distinguishesInternationalExtraNumbersGamesAndDraws() started.
+✔ Test distinguishesInternationalExtraNumbersGamesAndDraws() passed after 0.003 seconds.
+◇ Test oldBackupRestoresOneOriginalPerOwnRowAndKeepsDeliveryAndDraws() started.
+✔ Test oldBackupRestoresOneOriginalPerOwnRowAndKeepsDeliveryAndDraws() passed after 0.023 seconds.
+✔ Suite LotteryOwnRowStoreTests passed after 0.330 seconds.
+◇ Suite WeeklyLotteryReportTests started.
+◇ Test matchesUseExactGameDateAndSeparatePools() started.
+✔ Test matchesUseExactGameDateAndSeparatePools() passed after 0.001 seconds.
+◇ Test lottoBonusAndResultSortingDistinguishMissingFromZero() started.
+✔ Test lottoBonusAndResultSortingDistinguishMissingFromZero() passed after 0.001 seconds.
+◇ Test isoWeekIncludesCorrectYearAcrossNewYear() started.
+✔ Test isoWeekIncludesCorrectYearAcrossNewYear() passed after 0.001 seconds.
+◇ Test filteringRespectsYearGameAndExplicitSelection() started.
+✔ Test filteringRespectsYearGameAndExplicitSelection() passed after 0.001 seconds.
+◇ Test bothEurojackpotDrawDaysInWeekAreIncluded() started.
+✔ Test bothEurojackpotDrawDaysInWeekAreIncluded() passed after 0.001 seconds.
+◇ Test adaptersExcludeWinningDrawsAndPreserveLegacyMarkKey() started.
+✔ Test adaptersExcludeWinningDrawsAndPreserveLegacyMarkKey() passed after 0.001 seconds.
+◇ Test stableKeysDeduplicateRowsAndKeepDatesAndPoolsSeparate() started.
+✔ Test stableKeysDeduplicateRowsAndKeepDatesAndPoolsSeparate() passed after 0.001 seconds.
+◇ Test marksRoundTripAndCanBeUndoneWithoutChangingRowIdentity() started.
+✔ Test marksRoundTripAndCanBeUndoneWithoutChangingRowIdentity() passed after 0.001 seconds.
+◇ Test backupIncludesMarksWhileLegacyBackupLeavesThemUnspecified() started.
+✔ Test backupIncludesMarksWhileLegacyBackupLeavesThemUnspecified() passed after 0.001 seconds.
+◇ Test pageBreaksRetainAllRowsAndWorkbookAndPDFAreReadable() started.
+✔ Test pageBreaksRetainAllRowsAndWorkbookAndPDFAreReadable() passed after 0.165 seconds.
+✔ Suite WeeklyLotteryReportTests passed after 0.172 seconds.
+✔ Test run with 16 tests in 2 suites passed after 0.507 seconds.
+2026-11-20 07:46:52.593 xcodebuild[79657:1560282] [MT] IDETestOperationsObserverDebug: 37.585 elapsed -- Testing started completed.
+2026-11-20 07:46:52.593 xcodebuild[79657:1560282] [MT] IDETestOperationsObserverDebug: 0.000 sec, +0.000 sec -- start
+2026-11-20 07:46:52.593 xcodebuild[79657:1560282] [MT] IDETestOperationsObserverDebug: 37.585 sec, +37.585 sec -- end
+
+Test session results, code coverage, and logs:
+	/tmp/Lotto-Origin/Logs/Test/Test-Lotto-2026.11.20_07-46-03-+0100.xcresult
+
+** TEST SUCCEEDED **
+
+Testing started
