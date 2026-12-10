@@ -1,7 +1,7 @@
 import Foundation
 import Observation
 
-/// Derived from the synced delivery log, never inserted as manual ledger entries.
+/// Derived from the synced delivery log, never inserted as manual ledger entries.     
 /// This avoids duplicate expenses when two devices calculate the same row.
 struct AutomaticLotteryLedgerItem: Identifiable {
     let row: LotteryReportRow
