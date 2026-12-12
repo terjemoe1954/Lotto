@@ -1,0 +1,3 @@
+Åpne Mine registreringer → Importer Lotto fra PNG. Velg en lapp med 1–10 rekker og riktig trekningsdato. Kontroller antallet og tallene mot bildet.
+Nye rekker er grønne og forhåndsvalgt. Registrerte rekker er blå og kan velges for å merke dem som levert. Røde rekker må rettes eller utelates.
+Prøv å velge bort noen rekker. Sjekk at bare de valgte er merket som levert, også på den andre enheten.

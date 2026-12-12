@@ -14,7 +14,7 @@ import Foundation
         let day = LotteryCalendar.day(date)
         let rows = lines.compactMap { numbers($0) }
         guard LotteryCalendar.calendar.component(.weekday, from: day) == 7,
-              !rows.isEmpty, rows.count == lines.count, Set(rows).count == rows.count else {
+              (1...10).contains(rows.count), rows.count == lines.count, Set(rows).count == rows.count else {
             throw LottoBackupValidationError.invalid("Kontroller trekningsdato, tall og eventuelle doble rekker.")
         }
         let context = ModelContext(container)
@@ -34,5 +34,32 @@ import Foundation
         try context.save()
         return additions.count
     }
-}
 
+    enum Status: String {
+        case fresh = "Ny rekke"
+        case existing = "Allerede registrert"
+        case invalid = "Ugyldig rekke"
+        case duplicate = "Dublett i bildet"
+        var selectable: Bool { self == .fresh || self == .existing }
+    }
+
+    @MainActor struct Review {
+        let statuses: [Status]
+        let selected: [Int]
+        var newCount: Int { statuses.filter { $0 == .fresh }.count }
+        var existingCount: Int { statuses.filter { $0 == .existing }.count }
+
+        init(lines: [String], known: Set<[Int]>, choices: [Int: Bool]) {
+            var seen = Set<[Int]>()
+            let states: [Status] = lines.map { text in
+                guard let n = LottoTicketImport.numbers(text) else { return .invalid }
+                guard seen.insert(n).inserted else { return .duplicate }
+                return known.contains(n) ? .existing : .fresh
+            }
+            statuses = states
+            selected = states.indices.filter {
+                states[$0].selectable && (choices[$0] ?? (states[$0] == .fresh))
+            }
+        }
+    }
+}

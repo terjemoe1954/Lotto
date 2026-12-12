@@ -42,3 +42,46 @@ import Testing
     }
 }
 
+
+extension LottoTicketImportTests {
+    @Test func selectedOnly() throws {
+        let container = try LotteryRegistrationsTests().store()
+        let date = LotteryCalendar.date("2026-12-12")!
+        let c = container.mainContext
+        c.insert(Result(dato: date, nr1: 1, nr2: 2, nr3: 3, nr4: 4, nr5: 5, nr6: 6, nr7: 7))
+        try c.save()
+        let lines = ["1 2 3 4 5 6 7", "1 2 3 4 5 6 8", "1 2 3 4 5 6 9", "?", "1 2 3 4 5 6 8"]
+        let known: Set<[Int]> = [Array(1...7)]
+        let review = LottoTicketImport.Review(lines: lines, known: known, choices: [:])
+        #expect(review.statuses == [.existing, .fresh, .fresh, .invalid, .duplicate])
+        #expect(review.selected == [1, 2])
+        let selection = LottoTicketImport.Review(lines: lines, known: known, choices: [1:false, 3:true, 4:true])
+        #expect(selection.selected == [2])
+        let count = try LottoTicketImport.save(selection.selected.map { lines[$0] }, date: date, container: container)
+        #expect(count == 1)
+        let fresh = ModelContext(container)
+        let saved = try fresh.fetch(FetchDescriptor<Result>())
+        #expect(saved.map(\.nr7).sorted() == [7, 9])
+        let changes = try fresh.fetch(FetchDescriptor<LotteryDeliveryChange>()).map(\.record)
+        let delivered = AutomaticLotteryLedger.deliveredRows(changes)
+        #expect(delivered.map(\.mainNumbers) == [[1,2,3,4,5,6,9]])
+        #expect(LottoTicketImport.Review(lines: lines, known: known, choices: [0:true]).selected == [0,1,2])
+        #expect(LottoTicketImport.Review(lines: lines, known: [], choices: [:]).selected == [0,1,2])
+    }
+
+    @Test func acceptedSizes() throws {
+        let container = try LotteryRegistrationsTests().store()
+        let date = LotteryCalendar.date("2026-12-12")!
+        let lines = (7...17).map { "1 2 3 4 5 6 \($0)" }
+        for size in 1...10 {
+            let added = try LottoTicketImport.save(Array(lines.prefix(size)), date: date, container: container)
+            #expect(added == 1)
+        }
+        for input in [[], lines] {
+            #expect(throws: (any Error).self) {
+                try LottoTicketImport.save(input, date: date, container: container)
+            }
+        }
+    }
+}
+

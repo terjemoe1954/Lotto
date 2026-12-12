@@ -30,7 +30,7 @@ nonisolated enum LottoPNG {
             $0.topCandidates(1).first?.string.lowercased().contains("mine tall") == true
         }) else { throw CocoaError(.fileReadCorruptFile) }
 
-        // Ten-row portrait ticket. Ignore the index column and purchase date.
+        // Up to ten rows on a portrait ticket. Ignore the index column and purchase date.
         let scale = CGFloat(w) / CGFloat(h)
         var cells = Array(repeating: Array(repeating: "?", count: 7), count: 10)
         func read(_ results: [VNRecognizedTextObservation], band: CGRect = CGRect(x: 0, y: 0, width: w, height: h)) {
@@ -58,6 +58,11 @@ nonisolated enum LottoPNG {
             try VNImageRequestHandler(cgImage: image).perform([request])
             read(request.results ?? [])
         }
+        // Keep blank slots between detected rows so the row numbers stay aligned.
+        guard let last = cells.lastIndex(where: { $0.filter { $0 != "?" }.count >= 2 }) else {
+            throw CocoaError(.fileReadCorruptFile)
+        }
+        cells = Array(cells.prefix(last + 1))
         // Retry incomplete rows without the surrounding UI and row numbers.
         let width = CGFloat(w)
         for row in cells.indices where cells[row].contains("?") {
@@ -75,8 +80,7 @@ nonisolated enum LottoPNG {
                 read(request.results ?? [], band: cell)
             }
         }
-        guard cells.filter({ !$0.contains("?") }).count >= 1 else { throw CocoaError(.fileReadCorruptFile) }
+
         return (cells.map { $0.joined(separator: " ") }, image)
     }
 }
-

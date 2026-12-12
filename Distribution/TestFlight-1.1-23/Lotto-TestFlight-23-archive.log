@@ -1,0 +1,526 @@
+Command line invocation:
+    /Applications/Xcode.app/Contents/Developer/usr/bin/xcodebuild -project Lotto.xcodeproj -scheme Lotto -configuration Release -destination generic/platform=iOS -archivePath "/Users/terjemoe/Desktop/My Apps/Lotto/Distribution/TestFlight-1.1-23/Lotto.xcarchive" -derivedDataPath /private/tmp/Lotto-TestFlight-23 -allowProvisioningUpdates archive
+
+2026-12-12 06:04:14.962 xcodebuild[47368:6696112] [MT] IDERunDestination: Supported platforms for the buildables in the current scheme is empty.
+2026-12-12 06:04:15.054 xcodebuild[47368:6696112] [MT] IDESchemeActionsInvocationRecord: Device <DVTiPhonePlaceholder: 0x78bbd56580 (Any iOS Device | undefined_arch)> is missing operatingSystemVersion, operatingSystemVersionWithBuildNumber.
+ComputePackagePrebuildTargetDependencyGraph
+
+Prepare packages
+
+CreateBuildRequest
+
+SendProjectDescription
+
+CreateBuildOperation
+
+ComputeTargetDependencyGraph
+note: Building targets in dependency order
+note: Target dependency graph (1 target)
+    Target 'Lotto' in project 'Lotto' (no dependencies)
+
+GatherProvisioningInputs
+
+CreateBuildDescription
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -v -E -dM -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk -x c -c /dev/null
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --print-asset-tag-combinations --output-format xml1 /Users/terjemoe/Desktop/My Apps/Lotto/Lotto/Assets.xcassets
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/usr/bin/actool --version --output-format xml1
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc --version
+
+ExecuteExternalTool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/ld -version_details
+
+Build description signature: 56226cdb5dda408c156efdab175b7e51
+Build description path: /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/XCBuildData/56226cdb5dda408c156efdab175b7e51.xcbuilddata
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/ModuleCache.noindex
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/ModuleCache.noindex
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/CompilationCache.noindex
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/CompilationCache.noindex
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/PrecompiledHeaders
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/PrecompiledHeaders
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath
+
+ClangStatCache /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk /tmp/Lotto-TestFlight-23/SDKStatCaches.noindex/iphoneos27.2-24B8118-6890c9e4970e00494a266ff652f095d9.sdkstatcache
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang-stat-cache /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk -o /tmp/Lotto-TestFlight-23/SDKStatCaches.noindex/iphoneos27.2-24B8118-6890c9e4970e00494a266ff652f095d9.sdkstatcache
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/ExplicitPrecompiledModules
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/ExplicitPrecompiledModules
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos
+
+CreateBuildDirectory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    builtin-create-build-directory /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto-76316d62534f92812494dcb182992af8-VFS-iphoneos/all-product-headers.yaml
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto.xcodeproj
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto-76316d62534f92812494dcb182992af8-VFS-iphoneos/all-product-headers.yaml
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-own-target-headers.hmap (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-own-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-project-headers.hmap (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-project-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.hmap (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.LinkFileList (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.LinkFileList
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftConstValuesFileList (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftConstValuesFileList
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyStaticMetadataFileList (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyStaticMetadataFileList
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyMetadataFileList (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyMetadataFileList
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-generated-files.hmap (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-generated-files.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-target-headers.hmap (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-non-framework-target-headers.hmap (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-non-framework-target-headers.hmap
+
+WriteAuxiliaryFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/Entitlements.plist (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    write-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/Entitlements.plist
+
+SymLink /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.app ../../InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /bin/ln -sfh ../../InstallationBuildProductsLocation/Applications/Lotto.app /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.app
+
+MkDir /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /bin/mkdir -p /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+ProcessProductPackaging /Users/terjemoe/Library/Developer/Xcode/UserData/Provisioning\ Profiles/029c1ad8-11c8-4346-9e71-64616f4faa80.mobileprovision /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/embedded.mobileprovision (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-productPackagingUtility /Users/terjemoe/Library/Developer/Xcode/UserData/Provisioning\ Profiles/029c1ad8-11c8-4346-9e71-64616f4faa80.mobileprovision -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/embedded.mobileprovision
+
+ProcessProductPackaging /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Lotto.entitlements /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    
+    Entitlements:
+    
+    {
+    "application-identifier" = "4LR68777XL.com.terjemoe.Lotto";
+    "aps-environment" = development;
+    "com.apple.developer.icloud-container-identifiers" =     (
+        "iCloud.iCloude.com.terjemoe.Lottery"
+    );
+    "com.apple.developer.icloud-services" =     (
+        CloudKit
+    );
+    "com.apple.developer.team-identifier" = 4LR68777XL;
+    "get-task-allow" = 1;
+}
+    
+    builtin-productPackagingUtility /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Lotto.entitlements -entitlements -format xml -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent
+
+ProcessProductPackagingDER /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent.der (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /usr/bin/derq query -f xml -i /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent.der --raw
+
+MkDir /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /bin/mkdir -p /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned
+
+GenerateAssetSymbols /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Assets.xcassets (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Assets.xcassets --compile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_dependencies --output-partial-info-plist /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 26.2 --platform iphoneos --bundle-identifier com.terjemoe.Lotto --generate-swift-asset-symbols /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift --generate-objc-asset-symbols /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols.h --generate-asset-symbol-index /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/* com.apple.actool.compilation-results */
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols-Index.plist
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols.h
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift
+
+
+CpResource /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/lotto.json /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/lotto.json (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/lotto.json /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+MkDir /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/unthinned (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /bin/mkdir -p /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/unthinned
+
+CpResource /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/international-draws.json /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/international-draws.json (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/international-draws.json /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+CpResource /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/README.md /Users/terjemoe/Desktop/My\ Apps/Lotto/README.md (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/terjemoe/Desktop/My\ Apps/Lotto/README.md /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+CpResource /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/PrivacyInfo.xcprivacy /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/PrivacyInfo.xcprivacy (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/PrivacyInfo.xcprivacy /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+CompileAssetCatalogVariant thinned /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Assets.xcassets (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /Applications/Xcode.app/Contents/Developer/usr/bin/actool /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Assets.xcassets --compile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned --output-format human-readable-text --notices --warnings --export-dependency-info /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_dependencies_thinned --output-partial-info-plist /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist_thinned --app-icon AppIcon --accent-color AccentColor --compress-pngs --enable-on-demand-resources YES --development-region en --target-device iphone --target-device ipad --minimum-deployment-target 26.2 --platform iphoneos
+/* com.apple.actool.compilation-results */
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist_thinned
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned/AppIcon60x60@2x.png
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned/AppIcon76x76@2x~ipad.png
+/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned/Assets.car
+
+
+SwiftDriver Lotto normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-SwiftDriver -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Lotto -O -whole-module-optimization @/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk -target arm64-apple-ios26.2 -g -module-cache-path /tmp/Lotto-TestFlight-23/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -F /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64 -c -num-threads 8 -Xcc -ivfsstatcache -Xcc /tmp/Lotto-TestFlight-23/SDKStatCaches.noindex/iphoneos27.2-24B8118-6890c9e4970e00494a266ff652f095d9.sdkstatcache -output-file-map /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-TestFlight-23/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-TestFlight-23/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-generated-files.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-own-target-headers.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-project-headers.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/include -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -working-directory /Users/terjemoe/Desktop/My\ Apps/Lotto -no-emit-module-separately-wmo
+
+SwiftDriver\ Compilation Lotto normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-Swift-Compilation -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Lotto -O -whole-module-optimization @/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk -target arm64-apple-ios26.2 -g -module-cache-path /tmp/Lotto-TestFlight-23/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -F /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64 -c -num-threads 8 -Xcc -ivfsstatcache -Xcc /tmp/Lotto-TestFlight-23/SDKStatCaches.noindex/iphoneos27.2-24B8118-6890c9e4970e00494a266ff652f095d9.sdkstatcache -output-file-map /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-TestFlight-23/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-TestFlight-23/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-generated-files.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-own-target-headers.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-project-headers.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/include -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -working-directory /Users/terjemoe/Desktop/My\ Apps/Lotto -no-emit-module-separately-wmo
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdarg-B6NTIWR0O11GZRNVITZV2TF91.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_AvailabilityInternal-BJ5SKUTQDH5UE4KCTMOODTTI6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_float-6YRAZTRH96IMWXIBPL5VWUANC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdbool-AAYWG5MO1XIGJCK03JO1T1TR1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ptrauth-1RBHHMHN73XSNCE9OVP9NJ92N.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stddef-8FIOCR6DAKTYTTCFX62W6QVNL.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-8ERMK88JZPJQHGWBWZQA95AXO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/SwiftShims-5OUVWLV86KLFWPKOG8F0Y8SI2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/DeveloperToolsSupport-9JU6ZRPX906O6FEN4GKABIPKO.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ptrcheck-44RS5PJOBFTFD7NU63KT2BVOR.pcm
+
+LinkAssetCatalog /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Assets.xcassets (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-linkAssetCatalog --thinned /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/thinned --thinned-dependencies /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_dependencies_thinned --thinned-info-plist-content /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist_thinned --unthinned /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_output/unthinned --unthinned-dependencies /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_dependencies_unthinned --unthinned-info-plist-content /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist_unthinned --output /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app --plist-output /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist
+note: Emplaced /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Assets.car (in target 'Lotto' from project 'Lotto')
+note: Emplaced /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/AppIcon60x60@2x.png (in target 'Lotto' from project 'Lotto')
+note: Emplaced /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/AppIcon76x76@2x~ipad.png (in target 'Lotto' from project 'Lotto')
+
+ProcessInfoPlistFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Info.plist /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Info.plist (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-infoPlistUtility /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Info.plist -producttype com.apple.product-type.application -genpkginfo /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/PkgInfo -expandbuildsettings -format binary -platform iphoneos -additionalcontentfile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/assetcatalog_generated_info.plist -requiredArchitecture arm64 -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Info.plist
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_DarwinFoundation1-49CSRV1LMOMJYN9Q7AE4TCVAI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_limits-BS55CQ3RD4N3DAIB2LTP6Z8M5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_DarwinFoundation2-33YJGIPXZPLCILV7T5LSI3T0U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/sys_types-D530JWG0MC8FGE04VOM2ER8Y9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_tgmath-8SGCLNXDQHV3AUNRTJ8DJMST4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/string_h-AP09DVDP8CIAAMT24OV5TS8LI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdint-5S8S0Y0E6ID0YKZO6J6A1TMSM.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_DarwinFoundation3-53K9E1M318XALPCT9CI2KSCL9.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_intrinsics-37U3VS94SOPDX0IABN420IEUA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdatomic-54LN97JL0G643FX3P7YKHEDU0.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_inttypes-1ZYQ4OSG6B7Z9BMOMCMTZ1MS4.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Darwin-431BZA3RU4HDFAXXY3FZY1V8Y.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/simd-6TEHZZI7PMU46NOEKVLI0J0E3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ObjectiveC-5KYPJV30P3E17NEW9QSEMM64D.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/MachO-2QBZ4W0TCVZ0L0NRC016UYUFD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Compression-DZ15ZET75U2E9B79J6DJJRTCA.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/os_object-637URMFTQAK05KZ1AZR5W1AXD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/os_workgroup-20LUTNXK3UEHYMVLWQACC4J1R.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Spatial-9IGFMMQGIHELB5QDA8HOCNDWW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Dispatch-B0ZZAYV19ODP5C9IIK40H1IG2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreFoundation-7H18O4LI4QMXWPBJKD3LDUHXU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/dnssd-POQ8N2JEFME56ZEFIH0F5SPT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/XPC-3MS6DU595C3WVY4C24LFWFMCP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/os-6GWUA1ET5DBP3CZRVQ3P3UCEY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Security-7NTXA08OTBVAO9H9CV0A4CCVT.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CFNetwork-A9KY1ZFM0Q4H1Y822DGOLBU1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreGraphics-E6EVTAPU639834MBHI0WG3V0L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreAudioTypes-AT6LKYW9QSELTR261E85F6FUS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreAudio-6QZD93SGJISIXO67G5UJCKQBJ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Foundation-7YDY4DFVAS1AK1OBR6V9YDG3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ImageIO-BZNEJ40OS892Y38748T6Z9DLN.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreText-7F5JEOE4VFT95MQKXBXX6NYZR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Symbols-8K5I022M3HO63H7PQRGXBTLPX.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreData-39DGOMJDQPLUEXKZNIFZR2Q7W.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/IOSurface-3ARU700OIR7NPF1WOKUBISZF1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UserNotifications-C401KQOSNZJ5VQ98MH1WIXPH.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_LocationEssentials-3VMCIEVX14WCHXFSKTS8FS6UY.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-1VQYLBR3YOKT1EGU2M82DDBU5.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/DataDetection-4JTZ04DCBOSTSAKXJ08K0REWD.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreMIDI-6OJKCJMJLNSLCCM7F7Z2FO52Q.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/FileProvider-B67B1AOBDSS3X7MORF3CJCS1L.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Accessibility-AGB8ILWCE9FF0BYF5W0ZALO54.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Network-EKQLCOK4Z6UYM8X1FD7AYQCQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Metal-9Y7312BDTR48N7DA6KWV1KICW.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/OpenGLES-118MDG3N6IENSSKDCHLN9EQC1.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreTransferable-4SBM5Q3QVGHJ15NZPAIMP6JBC.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/OSLog-22SPVBC96T8I2IYTU3SY44I1G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AudioToolbox-EGWDBNKTT9XXIR8UTPPL7RG6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UIUtilities-40QHE588SA1AUUXT9VHATTQ1U.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreLocation-YKDR3HZGAZLT5M1Y2Q6PDOSR.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AVRouting-23OTLN9IQ8O566JZGK80T4CBE.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CloudKit-5J3BI6ZIY96XFA41FY7JMMJQ6.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreMotion-6EF0E7JAD64NF7JSDW8SE5IQS.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreVideo-7CBKYEBBPP8OKDB82IXC373HP.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreML-5U52FX9Z0NUEL5TASOM703SVI.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreMedia-2R6ZSCMSFOMTN7XGFOOOTJPWU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreImage-6B1OOZAQ6DDO9S2Y92XIZLVXF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Accelerate-9BL98SMNO6F7C72CGQ8RFFDK3.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/QuartzCore-EEYLLQXJLG33YJB6H0XAY64HU.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/SwiftUICore-3ZWG4RXCDMIK25CCIPUYLY3AQ.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Vision-DE578FNXDP1LYGOBKWGRRPATF.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/VideoToolbox-9A7JNOW5AWM3L7OGLKPYN38H2.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AVFAudio-INSNOAJ4F5Z1I6E6DYOFFWMV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/MediaToolbox-2VAF2BCWQKGA2A0ODNN8MKMML.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UIKit-3HM0244R753SOXT0BDPWGKY7M.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AVFoundation-C20RC8J2MAKAW2L4EONYLN43G.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/PDFKit-4Q8XA0YU4Y5TAMIVMQ3YEFXRV.pcm
+
+SwiftExplicitDependencyGeneratePcm arm64 /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/SwiftUI-9TSYAFJ8SJW14RG9V6AL011G.pcm
+
+SwiftCompile normal arm64 Compiling\ JackPot.swift,\ Result.swift,\ AutomaticLotteryLedger.swift,\ InternationalLottery.swift,\ InternationalLotteryStatistics.swift,\ InternationalSuggestionEngine.swift,\ LotteryDeliverySync.swift,\ LotteryDuplicateCleanup.swift,\ LotteryFavorites.swift,\ LotteryHomeSnapshot.swift,\ LotteryLedger.swift,\ LotteryOdds.swift,\ LotteryOwnGamesReset.swift,\ LotteryOwnRowStore.swift,\ LotteryRegistrationStore.swift,\ LotterySpending.swift,\ LotterySystem.swift,\ LotterySystemSelection.swift,\ LotteryWeightedSampling.swift,\ LottoAppPreferences.swift,\ LottoBackupDocument.swift,\ LottoBackupStore.swift,\ LottoCloudDevelopment.swift,\ LottoDateSupport.swift,\ LottoDrawUpdater.swift,\ LottoPNG.swift,\ LottoRules.swift,\ LottoStatistics.swift,\ LottoSuggestionEngine.swift,\ LottoTicketImport.swift,\ SettingsView.swift,\ WeeklyLotteryPDF.swift,\ WeeklyLotteryReport.swift,\ WeeklyLotteryWorkbook.swift,\ FindWinnerView.swift,\ FirstView.swift,\ InternationalStatisticsView.swift,\ InternationalSuggestionsView.swift,\ ListLotteryView.swift,\ ListRowsView.swift,\ LotteryCloudStatusSection.swift,\ LotteryDuplicateCleanupView.swift,\ LotteryFavoritesView.swift,\ LotteryHomeView.swift,\ LotteryLedgerView.swift,\ LotteryOddsSummary.swift,\ LotteryOwnGamesResetView.swift,\ LotteryRegistrationsView.swift,\ LotterySpendingSection.swift,\ LotterySystemView.swift,\ LotteryWinningsView.swift,\ LottoPrivacyView.swift,\ LottoTicketImportView.swift,\ MyLotteryView.swift,\ NewJackpotView.swift,\ NumberCountsView.swift,\ NumberPredictionForm.swift,\ PrintController.swift,\ WeeklyLotteryReportView.swift,\ StartApp.swift,\ GeneratedAssetSymbols.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/DataModels/JackPot.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/DataModels/Result.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/AutomaticLotteryLedger.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/InternationalLottery.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/InternationalLotteryStatistics.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/InternationalSuggestionEngine.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryDeliverySync.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryDuplicateCleanup.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryFavorites.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryHomeSnapshot.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryLedger.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryOdds.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryOwnGamesReset.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryOwnRowStore.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryRegistrationStore.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotterySpending.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotterySystem.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotterySystemSelection.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LotteryWeightedSampling.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoAppPreferences.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoBackupDocument.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoBackupStore.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoCloudDevelopment.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoDateSupport.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoDrawUpdater.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoPNG.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoRules.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoStatistics.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoSuggestionEngine.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/LottoTicketImport.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/SettingsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/WeeklyLotteryPDF.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/WeeklyLotteryReport.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Helpers/WeeklyLotteryWorkbook.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/FindWinnerView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/FirstView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/InternationalStatisticsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/InternationalSuggestionsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/ListLotteryView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/ListRowsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryCloudStatusSection.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryDuplicateCleanupView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryFavoritesView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryHomeView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryLedgerView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryOddsSummary.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryOwnGamesResetView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryRegistrationsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotterySpendingSection.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotterySystemView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LotteryWinningsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LottoPrivacyView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/LottoTicketImportView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/MyLotteryView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/NewJackpotView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/NumberCountsView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/NumberPredictionForm.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/PrintController.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/Views/WeeklyLotteryReportView.swift /Users/terjemoe/Desktop/My\ Apps/Lotto/Lotto/StartApp.swift /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/GeneratedAssetSymbols.swift /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/ImageIO.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/MediaToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreGraphics.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/DataDetection.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Accelerate.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/AVFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/FileProvider.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreMIDI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Compression.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_DarwinFoundation1.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/AudioToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_Builtin_float.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreText.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/simd.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Combine.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/SwiftData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Symbols.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Charts.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_StringProcessing.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/QuartzCore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/VideoToolbox.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Spatial.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/UIKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreImage.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreVideo.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/PDFKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreLocation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Swift.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreMedia.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/XPC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/os.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CloudKit.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreTransferable.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Dispatch.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/AVFAudio.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/ObjectiveC.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreMotion.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreFoundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Darwin.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Foundation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_Concurrency.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/UniformTypeIdentifiers.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/System.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/SwiftUICore.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/DeveloperToolsSupport.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Vision.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_DarwinFoundation2.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreML.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_DarwinFoundation3.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Accessibility.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Observation.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/CoreData.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Synchronization.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/Metal.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/_SwiftData_SwiftUI.swiftmodule/arm64e-apple-ios.swiftmodule /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos/prebuilt-modules/27.2/OSLog.swiftmodule/arm64e-apple-ios.swiftmodule /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_DarwinFoundation3-53K9E1M318XALPCT9CI2KSCL9.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AVRouting-23OTLN9IQ8O566JZGK80T4CBE.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Accelerate-9BL98SMNO6F7C72CGQ8RFFDK3.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/XPC-3MS6DU595C3WVY4C24LFWFMCP.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreImage-6B1OOZAQ6DDO9S2Y92XIZLVXF.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/DataDetection-4JTZ04DCBOSTSAKXJ08K0REWD.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_DarwinFoundation2-33YJGIPXZPLCILV7T5LSI3T0U.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreMedia-2R6ZSCMSFOMTN7XGFOOOTJPWU.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_SwiftConcurrencyShims-8ERMK88JZPJQHGWBWZQA95AXO.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/FileProvider-B67B1AOBDSS3X7MORF3CJCS1L.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UIKit-3HM0244R753SOXT0BDPWGKY7M.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AudioToolbox-EGWDBNKTT9XXIR8UTPPL7RG6.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/OSLog-22SPVBC96T8I2IYTU3SY44I1G.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/dnssd-POQ8N2JEFME56ZEFIH0F5SPT.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreVideo-7CBKYEBBPP8OKDB82IXC373HP.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Accessibility-AGB8ILWCE9FF0BYF5W0ZALO54.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreText-7F5JEOE4VFT95MQKXBXX6NYZR.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreAudio-6QZD93SGJISIXO67G5UJCKQBJ.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Dispatch-B0ZZAYV19ODP5C9IIK40H1IG2.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/os_object-637URMFTQAK05KZ1AZR5W1AXD.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/OpenGLES-118MDG3N6IENSSKDCHLN9EQC1.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreMIDI-6OJKCJMJLNSLCCM7F7Z2FO52Q.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/VideoToolbox-9A7JNOW5AWM3L7OGLKPYN38H2.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_tgmath-8SGCLNXDQHV3AUNRTJ8DJMST4.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Symbols-8K5I022M3HO63H7PQRGXBTLPX.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Security-7NTXA08OTBVAO9H9CV0A4CCVT.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreGraphics-E6EVTAPU639834MBHI0WG3V0L.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ptrcheck-44RS5PJOBFTFD7NU63KT2BVOR.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UniformTypeIdentifiers-1VQYLBR3YOKT1EGU2M82DDBU5.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/PDFKit-4Q8XA0YU4Y5TAMIVMQ3YEFXRV.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/SwiftUICore-3ZWG4RXCDMIK25CCIPUYLY3AQ.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/os_workgroup-20LUTNXK3UEHYMVLWQACC4J1R.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/QuartzCore-EEYLLQXJLG33YJB6H0XAY64HU.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreData-39DGOMJDQPLUEXKZNIFZR2Q7W.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/string_h-AP09DVDP8CIAAMT24OV5TS8LI.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_limits-BS55CQ3RD4N3DAIB2LTP6Z8M5.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreMotion-6EF0E7JAD64NF7JSDW8SE5IQS.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_LocationEssentials-3VMCIEVX14WCHXFSKTS8FS6UY.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/SwiftUI-9TSYAFJ8SJW14RG9V6AL011G.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdatomic-54LN97JL0G643FX3P7YKHEDU0.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ObjectiveC-5KYPJV30P3E17NEW9QSEMM64D.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Vision-DE578FNXDP1LYGOBKWGRRPATF.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_DarwinFoundation1-49CSRV1LMOMJYN9Q7AE4TCVAI.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/os-6GWUA1ET5DBP3CZRVQ3P3UCEY.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UserNotifications-C401KQOSNZJ5VQ98MH1WIXPH.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Foundation-7YDY4DFVAS1AK1OBR6V9YDG3.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreLocation-YKDR3HZGAZLT5M1Y2Q6PDOSR.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_inttypes-1ZYQ4OSG6B7Z9BMOMCMTZ1MS4.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AVFAudio-INSNOAJ4F5Z1I6E6DYOFFWMV.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stddef-8FIOCR6DAKTYTTCFX62W6QVNL.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdint-5S8S0Y0E6ID0YKZO6J6A1TMSM.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Spatial-9IGFMMQGIHELB5QDA8HOCNDWW.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreTransferable-4SBM5Q3QVGHJ15NZPAIMP6JBC.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_AvailabilityInternal-BJ5SKUTQDH5UE4KCTMOODTTI6.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/MediaToolbox-2VAF2BCWQKGA2A0ODNN8MKMML.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreAudioTypes-AT6LKYW9QSELTR261E85F6FUS.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/simd-6TEHZZI7PMU46NOEKVLI0J0E3.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Network-EKQLCOK4Z6UYM8X1FD7AYQCQ.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreFoundation-7H18O4LI4QMXWPBJKD3LDUHXU.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdarg-B6NTIWR0O11GZRNVITZV2TF91.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/sys_types-D530JWG0MC8FGE04VOM2ER8Y9.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Metal-9Y7312BDTR48N7DA6KWV1KICW.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CoreML-5U52FX9Z0NUEL5TASOM703SVI.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ImageIO-BZNEJ40OS892Y38748T6Z9DLN.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_intrinsics-37U3VS94SOPDX0IABN420IEUA.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/DeveloperToolsSupport-9JU6ZRPX906O6FEN4GKABIPKO.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/UIUtilities-40QHE588SA1AUUXT9VHATTQ1U.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CFNetwork-A9KY1ZFM0Q4H1Y822DGOLBU1.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/MachO-2QBZ4W0TCVZ0L0NRC016UYUFD.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/ptrauth-1RBHHMHN73XSNCE9OVP9NJ92N.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Darwin-431BZA3RU4HDFAXXY3FZY1V8Y.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/AVFoundation-C20RC8J2MAKAW2L4EONYLN43G.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/SwiftShims-5OUVWLV86KLFWPKOG8F0Y8SI2.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/Compression-DZ15ZET75U2E9B79J6DJJRTCA.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_stdbool-AAYWG5MO1XIGJCK03JO1T1TR1.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/_Builtin_float-6YRAZTRH96IMWXIBPL5VWUANC.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/IOSurface-3ARU700OIR7NPF1WOKUBISZF1.pcm /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules/CloudKit-5J3BI6ZIY96XFA41FY7JMMJQ6.pcm /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-dependencies-1.json (in target 'Lotto' from project 'Lotto')
+
+SwiftCompile normal arm64 (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    
+
+/Users/terjemoe/Desktop/My Apps/Lotto/Lotto/Views/WeeklyLotteryReportView.swift:229:10: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+227 |     private func matchedNumbers(_ row: LotteryReportRow) -> some View {
+228 |         (numberText(row.mainNumbers, mainHits: row.matches?.main ?? [], extraHits: row.game == .lotto ? row.matches?.extra ?? [] : [])
+229 |          + (row.extraNumbers.isEmpty ? Text("") : Text("  +  ") + numberText(row.extraNumbers, mainHits: [], extraHits: row.matches?.extra ?? [])))
+    |          `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+230 |             .font(.headline).monospacedDigit()
+231 |     }
+
+/Users/terjemoe/Desktop/My Apps/Lotto/Lotto/Views/WeeklyLotteryReportView.swift:229:65: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+227 |     private func matchedNumbers(_ row: LotteryReportRow) -> some View {
+228 |         (numberText(row.mainNumbers, mainHits: row.matches?.main ?? [], extraHits: row.game == .lotto ? row.matches?.extra ?? [] : [])
+229 |          + (row.extraNumbers.isEmpty ? Text("") : Text("  +  ") + numberText(row.extraNumbers, mainHits: [], extraHits: row.matches?.extra ?? [])))
+    |                                                                 `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+230 |             .font(.headline).monospacedDigit()
+231 |     }
+
+/Users/terjemoe/Desktop/My Apps/Lotto/Lotto/Views/WeeklyLotteryReportView.swift:236:64: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+234 |             let hit = mainHits.contains(item.element) || extraHits.contains(item.element)
+235 |             let suffix = extraHits.contains(item.element) ? "✓+" : hit ? "✓" : ""
+236 |             return result + Text(item.offset == 0 ? "" : "  ") +
+    |                                                                `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+237 |                 Text(String(format: "%02d", item.element) + suffix).foregroundColor(hit ? .green : .primary)
+238 |         }
+
+/Users/terjemoe/Desktop/My Apps/Lotto/Lotto/Views/WeeklyLotteryReportView.swift:236:27: warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+234 |             let hit = mainHits.contains(item.element) || extraHits.contains(item.element)
+235 |             let suffix = extraHits.contains(item.element) ? "✓+" : hit ? "✓" : ""
+236 |             return result + Text(item.offset == 0 ? "" : "  ") +
+    |                           `- warning: '+' was deprecated in iOS 26.0: Use string interpolation on `Text` instead: `Text("Hello \(name)")` [#DeprecatedDeclaration]
+237 |                 Text(String(format: "%02d", item.element) + suffix).foregroundColor(hit ? .green : .primary)
+238 |         }
+
+[#DeprecatedDeclaration]: <https://docs.swift.org/compiler/documentation/diagnostics/deprecated-declaration>
+SwiftDriverJobDiscovery normal arm64 Compiling JackPot.swift, Result.swift, AutomaticLotteryLedger.swift, InternationalLottery.swift, InternationalLotteryStatistics.swift, InternationalSuggestionEngine.swift, LotteryDeliverySync.swift, LotteryDuplicateCleanup.swift, LotteryFavorites.swift, LotteryHomeSnapshot.swift, LotteryLedger.swift, LotteryOdds.swift, LotteryOwnGamesReset.swift, LotteryOwnRowStore.swift, LotteryRegistrationStore.swift, LotterySpending.swift, LotterySystem.swift, LotterySystemSelection.swift, LotteryWeightedSampling.swift, LottoAppPreferences.swift, LottoBackupDocument.swift, LottoBackupStore.swift, LottoCloudDevelopment.swift, LottoDateSupport.swift, LottoDrawUpdater.swift, LottoPNG.swift, LottoRules.swift, LottoStatistics.swift, LottoSuggestionEngine.swift, LottoTicketImport.swift, SettingsView.swift, WeeklyLotteryPDF.swift, WeeklyLotteryReport.swift, WeeklyLotteryWorkbook.swift, FindWinnerView.swift, FirstView.swift, InternationalStatisticsView.swift, InternationalSuggestionsView.swift, ListLotteryView.swift, ListRowsView.swift, LotteryCloudStatusSection.swift, LotteryDuplicateCleanupView.swift, LotteryFavoritesView.swift, LotteryHomeView.swift, LotteryLedgerView.swift, LotteryOddsSummary.swift, LotteryOwnGamesResetView.swift, LotteryRegistrationsView.swift, LotterySpendingSection.swift, LotterySystemView.swift, LotteryWinningsView.swift, LottoPrivacyView.swift, LottoTicketImportView.swift, MyLotteryView.swift, NewJackpotView.swift, NumberCountsView.swift, NumberPredictionForm.swift, PrintController.swift, WeeklyLotteryReportView.swift, StartApp.swift, GeneratedAssetSymbols.swift (in target 'Lotto' from project 'Lotto')
+
+SwiftDriver\ Compilation\ Requirements Lotto normal arm64 com.apple.xcode.tools.swift.compiler (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-Swift-Compilation-Requirements -- /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/swiftc -module-name Lotto -O -whole-module-optimization @/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList -default-isolation\=MainActor -enable-bare-slash-regex -enable-upcoming-feature DisableOutwardActorInference -enable-upcoming-feature InferSendableFromCaptures -enable-upcoming-feature GlobalActorIsolatedTypesUsability -enable-upcoming-feature MemberImportVisibility -enable-upcoming-feature InferIsolatedConformances -enable-upcoming-feature NonisolatedNonsendingByDefault -enable-experimental-feature DebugDescriptionMacro -sdk /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk -target arm64-apple-ios26.2 -g -module-cache-path /tmp/Lotto-TestFlight-23/ModuleCache.noindex -Xfrontend -serialize-debugging-options -swift-version 5 -I /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -F /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -emit-localized-strings -emit-localized-strings-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64 -c -num-threads 8 -Xcc -ivfsstatcache -Xcc /tmp/Lotto-TestFlight-23/SDKStatCaches.noindex/iphoneos27.2-24B8118-6890c9e4970e00494a266ff652f095d9.sdkstatcache -output-file-map /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-OutputFileMap.json -save-temps -no-color-diagnostics -explicit-module-build -module-cache-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules -clang-scanner-module-cache-path /tmp/Lotto-TestFlight-23/ModuleCache.noindex -sdk-module-cache-path /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules -emit-dependencies -emit-module -emit-module-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -serialize-diagnostics -dependency-scan-serialize-diagnostics-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-dependency-scan.dia -validate-clang-modules-once -clang-build-session-file /tmp/Lotto-TestFlight-23/ModuleCache.noindex/Session.modulevalidation -Xcc -fmodules-prune-interval\=86400 -Xcc -fmodules-prune-after\=345600 -emit-const-values -const-gather-protocols-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_const_extract_protocols.json -Xcc -iquote -Xcc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-generated-files.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-own-target-headers.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-all-target-headers.hmap -Xcc -iquote -Xcc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto-project-headers.hmap -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/include -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources-normal/arm64 -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/arm64 -Xcc -I/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources -emit-objc-header -emit-objc-header-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -working-directory /Users/terjemoe/Desktop/My\ Apps/Lotto -no-emit-module-separately-wmo
+
+SwiftMergeGeneratedHeaders /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/Lotto-Swift.h /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-Swift.h (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-swiftHeaderTool -arch arm64 /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto-Swift.h -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/DerivedSources/Lotto-Swift.h
+
+Copy /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.swiftmodule/arm64-apple-ios.swiftdoc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftdoc (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftdoc /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.swiftmodule/arm64-apple-ios.swiftdoc
+
+Copy /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.swiftmodule/arm64-apple-ios.abi.json /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.abi.json (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.abi.json /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.swiftmodule/arm64-apple-ios.abi.json
+
+Copy /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.swiftmodule/arm64-apple-ios.swiftmodule /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-copy -exclude .DS_Store -exclude CVS -exclude .svn -exclude .git -exclude .hg -resolve-src-symlinks -rename /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.swiftmodule/arm64-apple-ios.swiftmodule
+
+Ld /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto normal (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/clang -Xlinker -reproducible -target arm64-apple-ios26.2 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk -Os -Xlinker -no_warn_duplicate_libraries -L/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos -L/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -F/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/EagerLinkingTBDs/Release-iphoneos -F/tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos -filelist /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.LinkFileList -Xlinker -rpath -Xlinker @executable_path/Frameworks -Xlinker -dead_strip -Xlinker -object_path_lto -Xlinker /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_lto.o -Xlinker -final_output -Xlinker /Applications/Lotto.app/Lotto -Xlinker -dependency_info -Xlinker /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_dependency_info.dat -fobjc-link-runtime -L/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/lib/swift/iphoneos -L/usr/lib/swift -Xlinker -add_ast_path -Xlinker /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.swiftmodule -Xlinker -no_adhoc_codesign -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto
+
+CopySwiftLibs /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-swiftStdLibTool --copy --verbose --sign FC7616347471937E30A0EDB70E482000919C5E41 --scan-executable /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto --scan-folder /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Frameworks --scan-folder /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/PlugIns --scan-folder /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/SystemExtensions --scan-folder /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Extensions --platform iphoneos --toolchain /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --destination /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Frameworks --unsigned-destination /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/SwiftSupport --strip-bitcode --strip-bitcode-tool /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/bitcode_strip --emit-dependency-info /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/SwiftStdLibToolInputDependencies.dep --filter-for-swift-os
+
+ExtractAppIntentsMetadata (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsmetadataprocessor --toolchain-dir /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain --module-name Lotto --sdk-root /Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS27.2.sdk --xcode-version 27B52 --platform-family iOS --deployment-target 26.2 --bundle-identifier com.terjemoe.Lotto --output /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app --target-triple arm64-apple-ios26.2 --binary-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto --dependency-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto_dependency_info.dat --stringsdata-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/ExtractedAppShortcutsMetadata.stringsdata --source-file-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftFileList --metadata-file-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyMetadataFileList --static-metadata-file-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyStaticMetadataFileList --swift-const-vals-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Objects-normal/arm64/Lotto.SwiftConstValuesFileList --compile-time-extraction --deployment-aware-processing --no-app-shortcuts-localization
+2026-12-12 06:04:48.370 appintentsmetadataprocessor[47528:6697254] Starting App Intents metadata extraction
+2026-12-12 06:04:48.379 appintentsmetadataprocessor[47528:6697254] warning: Metadata extraction skipped, no AppIntents.framework dependency found
+
+GenerateDSYMFile /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.app.dSYM /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    export PATH\=/Applications/Xcode.app/Contents/SharedFrameworks/SwiftBuild.framework/Versions/A/PlugIns/SWBBuildService.bundle/Contents/PlugIns/SWBUniversalPlatformPlugin.bundle/Contents/Frameworks/SWBUniversalPlatform.framework/Resources:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/libexec:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/usr/local/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/Platforms/iPhoneOS.platform/Developer/usr/local/bin:/Applications/Xcode.app/Contents/Developer/usr/bin:/Applications/Xcode.app/Contents/Developer/usr/local/bin:/usr/local/bin:/System/Cryptexes/App/usr/bin:/usr/bin:/bin:/usr/sbin:/sbin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/local/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/bin:/var/run/com.apple.security.cryptexd/codex.system/bootstrap/usr/appleinternal/bin:/pkg/env/global/bin:/Library/Apple/usr/bin:/Applications/ChatGPT.app/Contents/Resources/codex-cli/codex-path:/Users/terjemoe/.codex/tmp/arg0-macos/codex-arg0uIESdj:/Users/terjemoe/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/override:/Users/terjemoe/.docker/bin:/Users/terjemoe/.cache/codex-runtimes/codex-primary-runtime/dependencies/bin/fallback:/Applications/ChatGPT.app/Contents/Resources:/Applications/ChatGPT.app/Contents/Resources/codex-cli/CodexCLI.app/Contents/MacOS
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/dsymutil /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto -o /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/BuildProductsPath/Release-iphoneos/Lotto.app.dSYM
+
+AppIntentsSSUTraining (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/appintentsnltrainingprocessor --infoplist-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Info.plist --temp-dir-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/ssu --bundle-id com.terjemoe.Lotto --product-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app --extracted-metadata-path /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Metadata.appintents --deployment-postprocessing --metadata-file-list /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.DependencyMetadataFileList --source-file /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Info.plist --archive-ssu-assets
+2026-12-12 06:04:48.418 appintentsnltrainingprocessor[47530:6697260] Parsing options for appintentsnltrainingprocessor
+2026-12-12 06:04:48.418 appintentsnltrainingprocessor[47530:6697260] Starting AppIntents SSU YAML Generation
+2026-12-12 06:04:48.420 appintentsnltrainingprocessor[47530:6697260] No AppShortcuts found - Skipping.
+
+Strip /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/strip -D /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app/Lotto
+
+SetOwnerAndGroup terjemoe:staff /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /usr/sbin/chown -RH terjemoe:staff /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+SetMode u+w,go-w,a+rX /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /bin/chmod -RH u+w,go-w,a+rX /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+CodeSign /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    
+    Signing Identity:     "Apple Development: Terje Moe (F6AWQJL467)"
+    Provisioning Profile: "iOS Team Provisioning Profile: com.terjemoe.Lotto"
+                          (029c1ad8-11c8-4346-9e71-64616f4faa80)
+    
+    /usr/bin/codesign --force --sign FC7616347471937E30A0EDB70E482000919C5E41 --entitlements /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/Lotto.build/Release-iphoneos/Lotto.build/Lotto.app.xcent --generate-entitlement-der --strip-disallowed-xattrs /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+RegisterExecutionPolicyException /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-RegisterExecutionPolicyException /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+Validate /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    builtin-validationUtility /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app -validate-for-store -shallow-bundle -infoplist-subpath Info.plist
+
+Touch /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app (in target 'Lotto' from project 'Lotto')
+    cd /Users/terjemoe/Desktop/My\ Apps/Lotto
+    /usr/bin/touch -c /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/InstallationBuildProductsLocation/Applications/Lotto.app
+
+PruneExplicitPrecompiledModules /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/ExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/Lotto-TestFlight-23/SDKExplicitPrecompiledModules
+
+PruneExplicitPrecompiledModules /tmp/Lotto-TestFlight-23/Build/Intermediates.noindex/ArchiveIntermediates/Lotto/IntermediateBuildFilesPath/SwiftExplicitPrecompiledModules
+
+** ARCHIVE SUCCEEDED **
+
