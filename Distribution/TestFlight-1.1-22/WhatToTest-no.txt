@@ -1,0 +1,3 @@
+Test PNG-import på iPhone og iPad under Mine registreringer → Importer Lotto fra PNG.
+Velg ett helt skjermbilde fra «Mine tall» med 10 Lotto-rekker i mørk visning. Velg riktig lørdag og kontroller tallene før lagring.
+Sjekk at alle rekkene vises som levert i ukesrapporten. Importer samme bilde på nytt og kontroller at du får 0 nye rekker. Sjekk synkronisering til den andre enheten.

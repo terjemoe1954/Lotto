@@ -38,6 +38,7 @@ private struct LotteryRegistrationsContent: View {
     let manual: [LotteryLedgerEntry]
     @Query private var changes: [LotteryDeliveryChange]
     @State private var gameID = "all"
+    @State private var importingTicket = false
     @State private var limit = 50
     @State private var editingRow: LotteryReportRow?
     @State private var editingSystem: LotterySystemSelection?
@@ -56,6 +57,7 @@ private struct LotteryRegistrationsContent: View {
         NavigationStack {
             List {
                 Section("Velg registreringer") {
+                    Button("Importer Lotto fra PNG", systemImage: "doc.viewfinder") { importingTicket = true }
                     DatePicker("Dato i måneden", selection: $month, displayedComponents: .date)
                     Picker("Spill", selection: $gameID) {
                         Text("Alle spill").tag("all")
@@ -116,6 +118,13 @@ private struct LotteryRegistrationsContent: View {
             .toolbar { ToolbarItem(placement: .confirmationAction) { Button("Ferdig") { dismiss() } } }
             .onChange(of: month) { _, _ in limit = 50 }
             .onChange(of: gameID) { _, _ in limit = 50 }
+            .sheet(isPresented: $importingTicket) {
+                LottoTicketImportView { date in
+                    month = date
+                    gameID = "lotto"
+                    limit = 50
+                }
+            }
             .sheet(item: $editingRow) { LotteryRegistrationEditor(original: $0) }
             .sheet(item: $editingSystem) { LotterySavedSystemEditor(original: $0) }
             .sheet(item: $editingManual) { record in LotteryLedgerEditor(record: record, existing: manual.first { $0.entryID == record.id }) }

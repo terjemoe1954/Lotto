@@ -22,11 +22,6 @@ struct NumberPredictionForm: View {
     @State private var suggestedRows: [SuggestedRow] = []
     @State private var suggestionMode: SuggestionMode = .balansert
     @State private var suggestionCount = 5
-    @State private var stats: (
-        avgGaps: [Int: Double],
-        lastDates: [Int: Date],
-        nextDates: [Int: Date]
-    ) = ([:], [:], [:])
     @State private var isLoading = true
     @State private var isPresentingPrintDialog = false
     @State private var rowForTransfer: SuggestedRow?
@@ -228,18 +223,11 @@ struct NumberPredictionForm: View {
         selectedDate.formatted(Date.FormatStyle.dateTime.weekday(.abbreviated).day().month(.twoDigits).year())
     }
 
-    /// Loads stats from all draws and prepares predicted numbers.
+    /// Loads the draw archive and prepares suggestions for the selected date.
     private func loadStats() {
         Task { @MainActor in
             do {
-                let fetchedJackpots = try context.fetch(FetchDescriptor<JackPot>())
-                jackpots = fetchedJackpots
-                let (avgGaps, lastDates) = LottoStatistics.statsPerNumber(
-                    from: fetchedJackpots,
-                    excludeHighestGapFromAverage: excludeHighestGapFromAverage
-                )
-                let nextDates = LottoStatistics.nextDatesPerNumber(avgGaps: avgGaps, lastDates: lastDates)
-                stats = (avgGaps, lastDates, nextDates)
+                jackpots = try context.fetch(FetchDescriptor<JackPot>())
                 errorMessage = nil
                 saveMessage = nil
                 isLoading = false
@@ -254,17 +242,12 @@ struct NumberPredictionForm: View {
 
     /// Updates the predicted numbers and row suggestions for the selected date.
     private func updatePredictions() {
-        let calendar = Calendar.current
-        let toleranceDays = toleranse
-
-        predictedNumbers = stats.nextDates.filter { _, predictedDate in
-            if let daysDiff = calendar.dateComponents([.day], from: predictedDate, to: selectedDate).day {
-                return abs(Double(daysDiff)) <= toleranceDays
-            }
-            return false
-        }
-        .keys
-        .sorted()
+        predictedNumbers = LottoSuggestionEngine.intervalCandidates(
+            for: selectedDate,
+            jackpots: jackpots,
+            tolerance: toleranse,
+            excludeHighestGapFromAverage: excludeHighestGapFromAverage
+        )
 
         suggestedRows = LottoSuggestionEngine.makeSuggestedRows(
             for: selectedDate,

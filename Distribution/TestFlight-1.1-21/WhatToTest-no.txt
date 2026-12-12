@@ -1,0 +1,5 @@
+Forslag til Lotto-rekker
+- Velg en tidligere lørdag. Sjekk at Intervalltreff og forslag vises for den valgte datoen. Forslagene i Historikk og Blandet skal bare bruke trekninger før denne datoen.
+- Bytt til en annen lørdag og kontroller at intervalltreffene oppdateres.
+- Prøv Historikk og Blandet for en kommende trekning. Sjekk at du kan velge antall forslag og lagre rekker som før.
+- Gjenta på både iPhone og iPad.

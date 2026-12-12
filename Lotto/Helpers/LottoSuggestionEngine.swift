@@ -50,6 +50,26 @@ struct SuggestedRow: Identifiable, Hashable {
 }
 
 enum LottoSuggestionEngine {
+    private static func history(before date: Date, in jackpots: [JackPot]) -> [JackPot] {
+        let cutoff = LottoDateSupport.normalize(date)
+        return jackpots.filter { LottoDateSupport.normalize($0.dato) < cutoff }
+    }
+
+    static func intervalCandidates(for date: Date, jackpots: [JackPot], tolerance: Double,
+                                   excludeHighestGapFromAverage: Bool) -> [Int] {
+        let stats = LottoStatistics.statsPerNumber(
+            from: history(before: date, in: jackpots),
+            excludeHighestGapFromAverage: excludeHighestGapFromAverage
+        )
+        let calendar = Calendar.current
+        let nextDates = LottoStatistics.nextDatesPerNumber(avgGaps: stats.avgGaps, lastDates: stats.lastDates)
+        return nextDates.compactMap { number, predictedDate -> Int? in
+            guard let days = calendar.dateComponents([.day], from: predictedDate, to: date).day,
+                  abs(Double(days)) <= tolerance else { return nil }
+            return number
+        }.sorted()
+    }
+
     static func makeSuggestedRows(for date: Date, predictedNumbers: [Int], jackpots: [JackPot],
                                   mode: SuggestionMode = .balansert, rowCount: Int = 20,
                                   favoriteNumbers: [Int] = []) -> [SuggestedRow] {
@@ -62,7 +82,7 @@ enum LottoSuggestionEngine {
                                   favoriteNumbers: [Int] = [], using generator: inout R) -> [SuggestedRow] {
         guard rowCount > 0 else { return [] }
         // Looking at a past date must not use that draw or any later results.
-        let history = jackpots.filter { LottoDateSupport.normalize($0.dato) < LottoDateSupport.normalize(date) }
+        let history = history(before: date, in: jackpots)
         let sameWeek = history.filter { $0.weekNr == LottoDateSupport.weekNumber(for: date) }
         let overall = LottoStatistics.frequency(for: history), weekly = LottoStatistics.frequency(for: sameWeek)
         let predicted = Set(predictedNumbers.filter(LottoStatistics.validNumberRange.contains))

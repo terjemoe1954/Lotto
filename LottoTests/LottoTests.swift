@@ -80,6 +80,23 @@ struct LottoTests {
         #expect(stats.avgGaps[7] == 7.0)
     }
 
+    @Test func suggestionIntervalsIgnoreTheSelectedDrawAndLaterResults() {
+        let calendar = Calendar.current
+        let selected = calendar.date(from: DateComponents(year: 2026, month: 1, day: 17))!
+        func date(offset: Int) -> Date { calendar.date(byAdding: .day, value: offset, to: selected)! }
+
+        let past = [JackPot(dato: date(offset: -14), nr1: 7), JackPot(dato: date(offset: -7), nr1: 7)]
+        let sameDay = calendar.date(byAdding: .hour, value: 18, to: selected)!
+        let archive = past + [JackPot(dato: sameDay, nr1: 7), JackPot(dato: date(offset: 7), nr1: 7)]
+
+        #expect(LottoSuggestionEngine.intervalCandidates(
+            for: sameDay, jackpots: archive, tolerance: 3, excludeHighestGapFromAverage: false
+        ) == [7])
+        #expect(LottoSuggestionEngine.intervalCandidates(
+            for: selected, jackpots: Array(archive.suffix(2)), tolerance: 3, excludeHighestGapFromAverage: false
+        ).isEmpty)
+    }
+
     @Test func nextDatesAdvancePastReferenceDateWhenRequested() {
         let calendar = Calendar(identifier: .gregorian)
         let lastDate = calendar.date(from: DateComponents(year: 2026, month: 1, day: 3))!
